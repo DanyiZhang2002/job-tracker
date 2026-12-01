@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-11-30",
+  "lastUpdated": "2026-12-01",
   "note": "✅ realData:true 为实时抓取；🔗 realData:false 为官网直达",
-  "scrapedCount": 307,
+  "scrapedCount": 299,
   "staticCount": 15,
   "jobs": [
     {
@@ -10,7 +10,7 @@
       "logo": "🎵",
       "tier": "S",
       "companyType": "互联网大厂",
-      "position": "实习 | 字节全栈开发实习生（偏前后端都可）",
+      "position": "实习 | java（实习）",
       "category": [
         "综合岗位"
       ],
@@ -20,7 +20,7 @@
       "deadline": "以官网为准",
       "headcount": "若干",
       "realData": true,
-      "description": "字节跳动2026校招岗位：实习 | 字节全栈开发实习生（偏前后端都可）",
+      "description": "字节跳动2026校招岗位：实习 | java（实习）",
       "requirements": [
         "以官网岗位要求为准"
       ],
@@ -31,17 +31,17 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:18:20.436754",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:54:36.707451",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2003,
+      "id": 2002,
       "company": "字节跳动",
       "logo": "🎵",
       "tier": "S",
       "companyType": "互联网大厂",
-      "position": "实习 | 开发工程师",
+      "position": "实习 | Java（实习）",
       "category": [
         "综合岗位"
       ],
@@ -51,7 +51,7 @@
       "deadline": "以官网为准",
       "headcount": "若干",
       "realData": true,
-      "description": "字节跳动2026校招岗位：实习 | 开发工程师",
+      "description": "字节跳动2026校招岗位：实习 | Java（实习）",
       "requirements": [
         "以官网岗位要求为准"
       ],
@@ -62,8 +62,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:18:20.474911",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:54:36.730012",
       "source": "nowcoder-enterprise"
     },
     {
@@ -72,7 +72,7 @@
       "logo": "🎵",
       "tier": "S",
       "companyType": "互联网大厂",
-      "position": "社招 | 高级研发工程师",
+      "position": "实习 | Java(校招岗位)（实习）",
       "category": [
         "综合岗位"
       ],
@@ -82,7 +82,7 @@
       "deadline": "以官网为准",
       "headcount": "若干",
       "realData": true,
-      "description": "字节跳动2026校招岗位：社招 | 高级研发工程师",
+      "description": "字节跳动2026校招岗位：实习 | Java(校招岗位)（实习）",
       "requirements": [
         "以官网岗位要求为准"
       ],
@@ -93,225 +93,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:18:20.494918",
-      "source": "nowcoder-enterprise"
-    },
-    {
-      "id": 2005,
-      "company": "字节跳动",
-      "logo": "🎵",
-      "tier": "S",
-      "companyType": "互联网大厂",
-      "position": "社招 | 资深游戏服务器开发",
-      "category": [
-        "综合岗位"
-      ],
-      "location": "全国",
-      "type": "校招",
-      "season": "2026秋招",
-      "deadline": "以官网为准",
-      "headcount": "若干",
-      "realData": true,
-      "description": "字节跳动2026校招岗位：社招 | 资深游戏服务器开发",
-      "requirements": [
-        "以官网岗位要求为准"
-      ],
-      "applyUrl": "https://www.nowcoder.com/enterprise/665",
-      "tags": [
-        "字节跳动",
-        "校招",
-        "牛客直招"
-      ],
-      "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:18:20.511731",
-      "source": "nowcoder-enterprise"
-    },
-    {
-      "id": 2006,
-      "company": "字节跳动",
-      "logo": "🎵",
-      "tier": "S",
-      "companyType": "互联网大厂",
-      "position": "社招 | 数据分析师",
-      "category": [
-        "数据科学"
-      ],
-      "location": "全国",
-      "type": "校招",
-      "season": "2026秋招",
-      "deadline": "以官网为准",
-      "headcount": "若干",
-      "realData": true,
-      "description": "字节跳动2026校招岗位：社招 | 数据分析师",
-      "requirements": [
-        "以官网岗位要求为准"
-      ],
-      "applyUrl": "https://www.nowcoder.com/enterprise/665",
-      "tags": [
-        "字节跳动",
-        "校招",
-        "牛客直招"
-      ],
-      "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:18:20.528637",
-      "source": "nowcoder-enterprise"
-    },
-    {
-      "id": 2007,
-      "company": "字节跳动",
-      "logo": "🎵",
-      "tier": "S",
-      "companyType": "互联网大厂",
-      "position": "社招 | 前端开发工程师",
-      "category": [
-        "前端开发"
-      ],
-      "location": "全国",
-      "type": "校招",
-      "season": "2026秋招",
-      "deadline": "以官网为准",
-      "headcount": "若干",
-      "realData": true,
-      "description": "字节跳动2026校招岗位：社招 | 前端开发工程师",
-      "requirements": [
-        "以官网岗位要求为准"
-      ],
-      "applyUrl": "https://www.nowcoder.com/enterprise/665",
-      "tags": [
-        "字节跳动",
-        "校招",
-        "牛客直招"
-      ],
-      "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:18:20.549488",
-      "source": "nowcoder-enterprise"
-    },
-    {
-      "id": 2008,
-      "company": "字节跳动",
-      "logo": "🎵",
-      "tier": "S",
-      "companyType": "互联网大厂",
-      "position": "社招 | Android研发工程师",
-      "category": [
-        "综合岗位"
-      ],
-      "location": "全国",
-      "type": "校招",
-      "season": "2026秋招",
-      "deadline": "以官网为准",
-      "headcount": "若干",
-      "realData": true,
-      "description": "字节跳动2026校招岗位：社招 | Android研发工程师",
-      "requirements": [
-        "以官网岗位要求为准"
-      ],
-      "applyUrl": "https://www.nowcoder.com/enterprise/665",
-      "tags": [
-        "字节跳动",
-        "校招",
-        "牛客直招"
-      ],
-      "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:18:20.568215",
-      "source": "nowcoder-enterprise"
-    },
-    {
-      "id": 2009,
-      "company": "字节跳动",
-      "logo": "🎵",
-      "tier": "S",
-      "companyType": "互联网大厂",
-      "position": "社招 | 产品",
-      "category": [
-        "产品经理"
-      ],
-      "location": "全国",
-      "type": "校招",
-      "season": "2026秋招",
-      "deadline": "以官网为准",
-      "headcount": "若干",
-      "realData": true,
-      "description": "字节跳动2026校招岗位：社招 | 产品",
-      "requirements": [
-        "以官网岗位要求为准"
-      ],
-      "applyUrl": "https://www.nowcoder.com/enterprise/665",
-      "tags": [
-        "字节跳动",
-        "校招",
-        "牛客直招"
-      ],
-      "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:18:20.587916",
-      "source": "nowcoder-enterprise"
-    },
-    {
-      "id": 2010,
-      "company": "字节跳动",
-      "logo": "🎵",
-      "tier": "S",
-      "companyType": "互联网大厂",
-      "position": "社招 | iOS研发工程师",
-      "category": [
-        "综合岗位"
-      ],
-      "location": "全国",
-      "type": "校招",
-      "season": "2026秋招",
-      "deadline": "以官网为准",
-      "headcount": "若干",
-      "realData": true,
-      "description": "字节跳动2026校招岗位：社招 | iOS研发工程师",
-      "requirements": [
-        "以官网岗位要求为准"
-      ],
-      "applyUrl": "https://www.nowcoder.com/enterprise/665",
-      "tags": [
-        "字节跳动",
-        "校招",
-        "牛客直招"
-      ],
-      "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:18:20.606346",
-      "source": "nowcoder-enterprise"
-    },
-    {
-      "id": 2011,
-      "company": "字节跳动",
-      "logo": "🎵",
-      "tier": "S",
-      "companyType": "互联网大厂",
-      "position": "社招 | 运营",
-      "category": [
-        "策略运营"
-      ],
-      "location": "全国",
-      "type": "校招",
-      "season": "2026秋招",
-      "deadline": "以官网为准",
-      "headcount": "若干",
-      "realData": true,
-      "description": "字节跳动2026校招岗位：社招 | 运营",
-      "requirements": [
-        "以官网岗位要求为准"
-      ],
-      "applyUrl": "https://www.nowcoder.com/enterprise/665",
-      "tags": [
-        "字节跳动",
-        "校招",
-        "牛客直招"
-      ],
-      "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:18:20.627699",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:54:36.777125",
       "source": "nowcoder-enterprise"
     },
     {
@@ -320,7 +103,7 @@
       "logo": "🎵",
       "tier": "S",
       "companyType": "互联网大厂",
-      "position": "社招 | 后端研发Leader-电商供应链与物流",
+      "position": "实习 | java校招实习（实习）",
       "category": [
         "综合岗位"
       ],
@@ -330,7 +113,7 @@
       "deadline": "以官网为准",
       "headcount": "若干",
       "realData": true,
-      "description": "字节跳动2026校招岗位：社招 | 后端研发Leader-电商供应链与物流",
+      "description": "字节跳动2026校招岗位：实习 | java校招实习（实习）",
       "requirements": [
         "以官网岗位要求为准"
       ],
@@ -341,43 +124,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:18:20.644867",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:54:36.967937",
       "source": "nowcoder-enterprise"
     },
     {
       "id": 2013,
-      "company": "字节跳动",
-      "logo": "🎵",
-      "tier": "S",
-      "companyType": "互联网大厂",
-      "position": "社招 | 物流供应链研发",
-      "category": [
-        "综合岗位"
-      ],
-      "location": "全国",
-      "type": "校招",
-      "season": "2026秋招",
-      "deadline": "以官网为准",
-      "headcount": "若干",
-      "realData": true,
-      "description": "字节跳动2026校招岗位：社招 | 物流供应链研发",
-      "requirements": [
-        "以官网岗位要求为准"
-      ],
-      "applyUrl": "https://www.nowcoder.com/enterprise/665",
-      "tags": [
-        "字节跳动",
-        "校招",
-        "牛客直招"
-      ],
-      "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:18:20.661124",
-      "source": "nowcoder-enterprise"
-    },
-    {
-      "id": 2014,
       "company": "字节跳动",
       "logo": "🎵",
       "tier": "S",
@@ -403,8 +155,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:18:20.678331",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:54:36.990363",
       "source": "nowcoder-enterprise"
     },
     {
@@ -434,8 +186,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:18:32.922333",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:54:49.523431",
       "source": "nowcoder-enterprise"
     },
     {
@@ -465,8 +217,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:18:32.938796",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:54:49.544886",
       "source": "nowcoder-enterprise"
     },
     {
@@ -496,8 +248,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:18:32.954964",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:54:49.566433",
       "source": "nowcoder-enterprise"
     },
     {
@@ -527,8 +279,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:18:32.971927",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:54:49.591731",
       "source": "nowcoder-enterprise"
     },
     {
@@ -558,8 +310,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:18:32.989501",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:54:49.613604",
       "source": "nowcoder-enterprise"
     },
     {
@@ -589,8 +341,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:18:33.006745",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:54:49.634611",
       "source": "nowcoder-enterprise"
     },
     {
@@ -620,8 +372,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:18:44.972847",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:55:01.657746",
       "source": "nowcoder-enterprise"
     },
     {
@@ -651,8 +403,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:18:44.992892",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:55:01.680629",
       "source": "nowcoder-enterprise"
     },
     {
@@ -682,8 +434,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:18:45.010570",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:55:01.704792",
       "source": "nowcoder-enterprise"
     },
     {
@@ -713,8 +465,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:18:45.028625",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:55:01.727184",
       "source": "nowcoder-enterprise"
     },
     {
@@ -744,8 +496,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:18:45.060538",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:55:01.769520",
       "source": "nowcoder-enterprise"
     },
     {
@@ -775,8 +527,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:18:45.080188",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:55:01.794027",
       "source": "nowcoder-enterprise"
     },
     {
@@ -806,8 +558,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:18:45.151530",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:55:01.883359",
       "source": "nowcoder-enterprise"
     },
     {
@@ -837,8 +589,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:18:45.171974",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:55:01.909630",
       "source": "nowcoder-enterprise"
     },
     {
@@ -868,8 +620,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:18:45.189167",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:55:01.938789",
       "source": "nowcoder-enterprise"
     },
     {
@@ -899,8 +651,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:18:58.056543",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:55:14.732752",
       "source": "nowcoder-enterprise"
     },
     {
@@ -930,8 +682,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:18:58.089246",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:55:14.781823",
       "source": "nowcoder-enterprise"
     },
     {
@@ -961,8 +713,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:18:58.105428",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:55:14.805395",
       "source": "nowcoder-enterprise"
     },
     {
@@ -992,8 +744,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:18:58.122114",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:55:14.827648",
       "source": "nowcoder-enterprise"
     },
     {
@@ -1023,12 +775,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:18:58.138528",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:55:14.848728",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2037,
+      "id": 2038,
       "company": "美团",
       "logo": "🛵",
       "tier": "S",
@@ -1054,8 +806,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:18:58.154115",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:55:14.893789",
       "source": "nowcoder-enterprise"
     },
     {
@@ -1085,8 +837,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:18:58.232552",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:55:14.983005",
       "source": "nowcoder-enterprise"
     },
     {
@@ -1116,8 +868,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:18:58.249991",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:55:15.008235",
       "source": "nowcoder-enterprise"
     },
     {
@@ -1147,8 +899,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:18:58.265891",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:55:15.029863",
       "source": "nowcoder-enterprise"
     },
     {
@@ -1178,8 +930,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:19:10.235018",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:55:27.429765",
       "source": "nowcoder-enterprise"
     },
     {
@@ -1209,8 +961,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:19:10.260787",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:55:27.454199",
       "source": "nowcoder-enterprise"
     },
     {
@@ -1240,8 +992,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:19:10.278157",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:55:27.477958",
       "source": "nowcoder-enterprise"
     },
     {
@@ -1271,8 +1023,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:19:10.301809",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:55:27.509426",
       "source": "nowcoder-enterprise"
     },
     {
@@ -1302,8 +1054,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:19:10.331330",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:55:27.550104",
       "source": "nowcoder-enterprise"
     },
     {
@@ -1333,8 +1085,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:19:10.347646",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:55:27.573673",
       "source": "nowcoder-enterprise"
     },
     {
@@ -1364,8 +1116,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:19:10.416815",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:55:27.660438",
       "source": "nowcoder-enterprise"
     },
     {
@@ -1395,8 +1147,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:19:10.433543",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:55:27.683502",
       "source": "nowcoder-enterprise"
     },
     {
@@ -1426,8 +1178,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:19:10.451543",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:55:27.707139",
       "source": "nowcoder-enterprise"
     },
     {
@@ -1457,8 +1209,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:19:22.333393",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:55:40.630155",
       "source": "nowcoder-enterprise"
     },
     {
@@ -1488,8 +1240,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:19:22.349365",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:55:40.653862",
       "source": "nowcoder-enterprise"
     },
     {
@@ -1519,8 +1271,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:19:22.365811",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:55:40.676817",
       "source": "nowcoder-enterprise"
     },
     {
@@ -1550,8 +1302,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:19:22.382847",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:55:40.701659",
       "source": "nowcoder-enterprise"
     },
     {
@@ -1581,8 +1333,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:19:22.412297",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:55:40.743517",
       "source": "nowcoder-enterprise"
     },
     {
@@ -1612,8 +1364,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:19:22.428007",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:55:40.766170",
       "source": "nowcoder-enterprise"
     },
     {
@@ -1643,8 +1395,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:19:22.494424",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:55:40.854181",
       "source": "nowcoder-enterprise"
     },
     {
@@ -1674,8 +1426,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:19:22.513579",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:55:40.877654",
       "source": "nowcoder-enterprise"
     },
     {
@@ -1705,8 +1457,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:19:22.531601",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:55:40.901698",
       "source": "nowcoder-enterprise"
     },
     {
@@ -1736,8 +1488,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:19:34.448407",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:55:52.798854",
       "source": "nowcoder-enterprise"
     },
     {
@@ -1767,8 +1519,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:19:34.464631",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:55:52.822623",
       "source": "nowcoder-enterprise"
     },
     {
@@ -1798,8 +1550,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:19:34.482350",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:55:52.845107",
       "source": "nowcoder-enterprise"
     },
     {
@@ -1829,8 +1581,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:19:34.499128",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:55:52.869772",
       "source": "nowcoder-enterprise"
     },
     {
@@ -1860,8 +1612,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:19:34.529814",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:55:52.910299",
       "source": "nowcoder-enterprise"
     },
     {
@@ -1891,8 +1643,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:19:34.546582",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:55:52.932190",
       "source": "nowcoder-enterprise"
     },
     {
@@ -1922,8 +1674,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:19:34.608260",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:55:53.019668",
       "source": "nowcoder-enterprise"
     },
     {
@@ -1953,8 +1705,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:19:34.624844",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:55:53.044118",
       "source": "nowcoder-enterprise"
     },
     {
@@ -1984,8 +1736,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:19:34.641480",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:55:53.065866",
       "source": "nowcoder-enterprise"
     },
     {
@@ -2015,8 +1767,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:19:46.564540",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:56:05.095803",
       "source": "nowcoder-enterprise"
     },
     {
@@ -2046,8 +1798,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:19:46.581349",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:56:05.120375",
       "source": "nowcoder-enterprise"
     },
     {
@@ -2077,8 +1829,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:19:46.597685",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:56:05.143400",
       "source": "nowcoder-enterprise"
     },
     {
@@ -2108,8 +1860,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:19:46.614455",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:56:05.167427",
       "source": "nowcoder-enterprise"
     },
     {
@@ -2139,8 +1891,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:19:46.643547",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:56:05.214463",
       "source": "nowcoder-enterprise"
     },
     {
@@ -2170,8 +1922,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:19:46.659811",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:56:05.240041",
       "source": "nowcoder-enterprise"
     },
     {
@@ -2201,8 +1953,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:19:46.720772",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:56:05.329232",
       "source": "nowcoder-enterprise"
     },
     {
@@ -2232,8 +1984,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:19:46.740742",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:56:05.355378",
       "source": "nowcoder-enterprise"
     },
     {
@@ -2263,8 +2015,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:19:46.756943",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:56:05.378899",
       "source": "nowcoder-enterprise"
     },
     {
@@ -2294,8 +2046,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:19:58.926244",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:56:17.642300",
       "source": "nowcoder-enterprise"
     },
     {
@@ -2325,8 +2077,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:19:58.942692",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:56:17.666474",
       "source": "nowcoder-enterprise"
     },
     {
@@ -2356,8 +2108,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:19:58.959354",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:56:17.688542",
       "source": "nowcoder-enterprise"
     },
     {
@@ -2387,8 +2139,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:19:58.976114",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:56:17.711397",
       "source": "nowcoder-enterprise"
     },
     {
@@ -2418,8 +2170,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:19:59.004424",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:56:17.752195",
       "source": "nowcoder-enterprise"
     },
     {
@@ -2449,8 +2201,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:19:59.023574",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:56:17.775337",
       "source": "nowcoder-enterprise"
     },
     {
@@ -2480,8 +2232,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:19:59.084414",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:56:17.860710",
       "source": "nowcoder-enterprise"
     },
     {
@@ -2511,8 +2263,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:19:59.101184",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:56:17.921635",
       "source": "nowcoder-enterprise"
     },
     {
@@ -2542,8 +2294,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:19:59.117603",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:56:17.943850",
       "source": "nowcoder-enterprise"
     },
     {
@@ -2573,8 +2325,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:20:11.315958",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:56:30.426870",
       "source": "nowcoder-enterprise"
     },
     {
@@ -2604,8 +2356,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:20:11.332345",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:56:30.452173",
       "source": "nowcoder-enterprise"
     },
     {
@@ -2635,8 +2387,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:20:11.348873",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:56:30.475479",
       "source": "nowcoder-enterprise"
     },
     {
@@ -2666,8 +2418,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:20:11.365051",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:56:30.499151",
       "source": "nowcoder-enterprise"
     },
     {
@@ -2697,8 +2449,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:20:11.394768",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:56:30.543376",
       "source": "nowcoder-enterprise"
     },
     {
@@ -2728,8 +2480,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:20:11.413693",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:56:30.567658",
       "source": "nowcoder-enterprise"
     },
     {
@@ -2759,8 +2511,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:20:11.475238",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:56:30.655859",
       "source": "nowcoder-enterprise"
     },
     {
@@ -2790,8 +2542,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:20:11.492114",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:56:30.678328",
       "source": "nowcoder-enterprise"
     },
     {
@@ -2821,8 +2573,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:20:11.509106",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:56:30.702050",
       "source": "nowcoder-enterprise"
     },
     {
@@ -2852,8 +2604,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:20:23.665552",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:56:43.161157",
       "source": "nowcoder-enterprise"
     },
     {
@@ -2883,8 +2635,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:20:23.682321",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:56:43.187150",
       "source": "nowcoder-enterprise"
     },
     {
@@ -2914,8 +2666,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:20:23.698901",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:56:43.209427",
       "source": "nowcoder-enterprise"
     },
     {
@@ -2945,8 +2697,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:20:23.715323",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:56:43.234077",
       "source": "nowcoder-enterprise"
     },
     {
@@ -2976,8 +2728,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:20:23.744982",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:56:43.275071",
       "source": "nowcoder-enterprise"
     },
     {
@@ -3007,8 +2759,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:20:23.761441",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:56:43.298849",
       "source": "nowcoder-enterprise"
     },
     {
@@ -3038,8 +2790,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:20:23.825256",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:56:43.389776",
       "source": "nowcoder-enterprise"
     },
     {
@@ -3069,8 +2821,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:20:23.841535",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:56:43.412080",
       "source": "nowcoder-enterprise"
     },
     {
@@ -3100,8 +2852,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:20:23.858814",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:56:43.437352",
       "source": "nowcoder-enterprise"
     },
     {
@@ -3131,8 +2883,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:20:35.964455",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:56:55.357460",
       "source": "nowcoder-enterprise"
     },
     {
@@ -3162,8 +2914,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:20:35.981423",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:56:55.384386",
       "source": "nowcoder-enterprise"
     },
     {
@@ -3193,8 +2945,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:20:35.998421",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:56:55.407178",
       "source": "nowcoder-enterprise"
     },
     {
@@ -3224,8 +2976,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:20:36.014220",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:56:55.429851",
       "source": "nowcoder-enterprise"
     },
     {
@@ -3255,8 +3007,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:20:36.044217",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:56:55.471801",
       "source": "nowcoder-enterprise"
     },
     {
@@ -3286,8 +3038,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:20:36.061085",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:56:55.495797",
       "source": "nowcoder-enterprise"
     },
     {
@@ -3317,8 +3069,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:20:36.124453",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:56:55.579166",
       "source": "nowcoder-enterprise"
     },
     {
@@ -3348,8 +3100,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:20:36.141320",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:56:55.603225",
       "source": "nowcoder-enterprise"
     },
     {
@@ -3379,8 +3131,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:20:36.158711",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:56:55.625829",
       "source": "nowcoder-enterprise"
     },
     {
@@ -3410,8 +3162,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:20:48.324283",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:57:07.652305",
       "source": "nowcoder-enterprise"
     },
     {
@@ -3441,8 +3193,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:20:48.340707",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:57:07.673803",
       "source": "nowcoder-enterprise"
     },
     {
@@ -3472,8 +3224,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:20:48.356778",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:57:07.695415",
       "source": "nowcoder-enterprise"
     },
     {
@@ -3503,8 +3255,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:20:48.373954",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:57:07.719088",
       "source": "nowcoder-enterprise"
     },
     {
@@ -3534,8 +3286,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:20:48.401504",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:57:07.759671",
       "source": "nowcoder-enterprise"
     },
     {
@@ -3565,8 +3317,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:20:48.417943",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:57:07.783609",
       "source": "nowcoder-enterprise"
     },
     {
@@ -3596,8 +3348,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:20:48.482108",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:57:07.872578",
       "source": "nowcoder-enterprise"
     },
     {
@@ -3627,8 +3379,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:20:48.499737",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:57:07.894837",
       "source": "nowcoder-enterprise"
     },
     {
@@ -3658,8 +3410,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:20:48.516730",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:57:07.919424",
       "source": "nowcoder-enterprise"
     },
     {
@@ -3689,8 +3441,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:21:00.578283",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:57:20.292936",
       "source": "nowcoder-enterprise"
     },
     {
@@ -3720,8 +3472,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:21:00.594302",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:57:20.316232",
       "source": "nowcoder-enterprise"
     },
     {
@@ -3751,8 +3503,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:21:00.609898",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:57:20.339233",
       "source": "nowcoder-enterprise"
     },
     {
@@ -3782,8 +3534,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:21:00.625960",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:57:20.365389",
       "source": "nowcoder-enterprise"
     },
     {
@@ -3813,8 +3565,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:21:00.653259",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:57:20.406770",
       "source": "nowcoder-enterprise"
     },
     {
@@ -3844,8 +3596,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:21:00.669762",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:57:20.435488",
       "source": "nowcoder-enterprise"
     },
     {
@@ -3875,8 +3627,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:21:00.732124",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:57:20.526240",
       "source": "nowcoder-enterprise"
     },
     {
@@ -3906,8 +3658,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:21:00.749261",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:57:20.550248",
       "source": "nowcoder-enterprise"
     },
     {
@@ -3937,8 +3689,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:21:00.766342",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:57:20.574761",
       "source": "nowcoder-enterprise"
     },
     {
@@ -3968,8 +3720,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:21:12.877226",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:57:32.916002",
       "source": "nowcoder-enterprise"
     },
     {
@@ -3999,8 +3751,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:21:12.892946",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:57:32.938889",
       "source": "nowcoder-enterprise"
     },
     {
@@ -4030,8 +3782,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:21:12.909025",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:57:32.961795",
       "source": "nowcoder-enterprise"
     },
     {
@@ -4061,8 +3813,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:21:12.925389",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:57:32.985701",
       "source": "nowcoder-enterprise"
     },
     {
@@ -4092,8 +3844,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:21:12.953896",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:57:33.025349",
       "source": "nowcoder-enterprise"
     },
     {
@@ -4123,8 +3875,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:21:12.969697",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:57:33.049036",
       "source": "nowcoder-enterprise"
     },
     {
@@ -4154,8 +3906,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:21:13.030098",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:57:33.135140",
       "source": "nowcoder-enterprise"
     },
     {
@@ -4185,8 +3937,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:21:13.046799",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:57:33.159566",
       "source": "nowcoder-enterprise"
     },
     {
@@ -4216,8 +3968,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:21:13.063614",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:57:33.182568",
       "source": "nowcoder-enterprise"
     },
     {
@@ -4247,8 +3999,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:21:25.055816",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:57:46.085871",
       "source": "nowcoder-enterprise"
     },
     {
@@ -4278,8 +4030,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:21:25.072759",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:57:46.108833",
       "source": "nowcoder-enterprise"
     },
     {
@@ -4309,8 +4061,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:21:25.090619",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:57:46.132218",
       "source": "nowcoder-enterprise"
     },
     {
@@ -4340,8 +4092,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:21:25.114833",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:57:46.158740",
       "source": "nowcoder-enterprise"
     },
     {
@@ -4371,8 +4123,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:21:25.144725",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:57:46.201394",
       "source": "nowcoder-enterprise"
     },
     {
@@ -4402,8 +4154,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:21:25.160792",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:57:46.224208",
       "source": "nowcoder-enterprise"
     },
     {
@@ -4433,8 +4185,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:21:25.225347",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:57:46.314988",
       "source": "nowcoder-enterprise"
     },
     {
@@ -4464,8 +4216,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:21:25.257273",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:57:46.357068",
       "source": "nowcoder-enterprise"
     },
     {
@@ -4495,8 +4247,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:21:25.274539",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:57:46.382074",
       "source": "nowcoder-enterprise"
     },
     {
@@ -4526,8 +4278,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:21:37.272716",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:57:58.717464",
       "source": "nowcoder-enterprise"
     },
     {
@@ -4557,8 +4309,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:21:37.288804",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:57:58.740524",
       "source": "nowcoder-enterprise"
     },
     {
@@ -4588,8 +4340,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:21:37.305292",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:57:58.764839",
       "source": "nowcoder-enterprise"
     },
     {
@@ -4619,8 +4371,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:21:37.321696",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:57:58.787398",
       "source": "nowcoder-enterprise"
     },
     {
@@ -4650,8 +4402,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:21:37.350433",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:57:58.827080",
       "source": "nowcoder-enterprise"
     },
     {
@@ -4681,8 +4433,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:21:37.368585",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:57:58.850517",
       "source": "nowcoder-enterprise"
     },
     {
@@ -4712,8 +4464,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:21:37.430957",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:57:58.938126",
       "source": "nowcoder-enterprise"
     },
     {
@@ -4743,8 +4495,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:21:37.448820",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:57:58.960718",
       "source": "nowcoder-enterprise"
     },
     {
@@ -4774,8 +4526,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:21:37.464222",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:57:58.984764",
       "source": "nowcoder-enterprise"
     },
     {
@@ -4805,8 +4557,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:21:49.807577",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:58:10.873410",
       "source": "nowcoder-enterprise"
     },
     {
@@ -4836,8 +4588,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:21:49.823964",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:58:10.897224",
       "source": "nowcoder-enterprise"
     },
     {
@@ -4867,8 +4619,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:21:49.840236",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:58:10.919685",
       "source": "nowcoder-enterprise"
     },
     {
@@ -4898,8 +4650,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:21:49.856451",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:58:10.942437",
       "source": "nowcoder-enterprise"
     },
     {
@@ -4929,8 +4681,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:21:49.885925",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:58:10.984333",
       "source": "nowcoder-enterprise"
     },
     {
@@ -4960,8 +4712,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:21:49.902627",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:58:11.008493",
       "source": "nowcoder-enterprise"
     },
     {
@@ -4991,8 +4743,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:21:49.963360",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:58:11.102580",
       "source": "nowcoder-enterprise"
     },
     {
@@ -5022,8 +4774,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:21:49.980274",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:58:11.124132",
       "source": "nowcoder-enterprise"
     },
     {
@@ -5053,8 +4805,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:21:49.997251",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:58:11.148396",
       "source": "nowcoder-enterprise"
     },
     {
@@ -5084,8 +4836,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:22:01.912687",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:58:23.015562",
       "source": "nowcoder-enterprise"
     },
     {
@@ -5115,8 +4867,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:22:01.929050",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:58:23.038584",
       "source": "nowcoder-enterprise"
     },
     {
@@ -5146,8 +4898,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:22:01.944618",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:58:23.063913",
       "source": "nowcoder-enterprise"
     },
     {
@@ -5177,8 +4929,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:22:01.961217",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:58:23.087524",
       "source": "nowcoder-enterprise"
     },
     {
@@ -5208,8 +4960,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:22:01.991484",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:58:23.126450",
       "source": "nowcoder-enterprise"
     },
     {
@@ -5239,8 +4991,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:22:02.008994",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:58:23.149573",
       "source": "nowcoder-enterprise"
     },
     {
@@ -5270,8 +5022,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:22:02.070720",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:58:23.237448",
       "source": "nowcoder-enterprise"
     },
     {
@@ -5301,8 +5053,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:22:02.087799",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:58:23.259687",
       "source": "nowcoder-enterprise"
     },
     {
@@ -5332,8 +5084,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:22:02.104572",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:58:23.283522",
       "source": "nowcoder-enterprise"
     },
     {
@@ -5363,8 +5115,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:22:14.096458",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:58:35.494449",
       "source": "nowcoder-enterprise"
     },
     {
@@ -5394,8 +5146,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:22:14.113629",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:58:35.519061",
       "source": "nowcoder-enterprise"
     },
     {
@@ -5425,8 +5177,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:22:14.129623",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:58:35.546209",
       "source": "nowcoder-enterprise"
     },
     {
@@ -5456,8 +5208,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:22:14.146213",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:58:35.571144",
       "source": "nowcoder-enterprise"
     },
     {
@@ -5487,8 +5239,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:22:14.175258",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:58:35.614739",
       "source": "nowcoder-enterprise"
     },
     {
@@ -5518,8 +5270,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:22:14.192124",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:58:35.636662",
       "source": "nowcoder-enterprise"
     },
     {
@@ -5549,8 +5301,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:22:14.256874",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:58:35.725841",
       "source": "nowcoder-enterprise"
     },
     {
@@ -5580,8 +5332,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:22:14.273517",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:58:35.751082",
       "source": "nowcoder-enterprise"
     },
     {
@@ -5611,8 +5363,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:22:14.289839",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:58:35.773439",
       "source": "nowcoder-enterprise"
     },
     {
@@ -5642,8 +5394,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:22:26.157756",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:58:47.833481",
       "source": "nowcoder-enterprise"
     },
     {
@@ -5673,8 +5425,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:22:26.172848",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:58:47.855858",
       "source": "nowcoder-enterprise"
     },
     {
@@ -5704,8 +5456,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:22:26.189458",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:58:47.879119",
       "source": "nowcoder-enterprise"
     },
     {
@@ -5735,8 +5487,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:22:26.206046",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:58:47.901977",
       "source": "nowcoder-enterprise"
     },
     {
@@ -5766,8 +5518,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:22:26.236932",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:58:47.942018",
       "source": "nowcoder-enterprise"
     },
     {
@@ -5797,8 +5549,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:22:26.253343",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:58:47.965873",
       "source": "nowcoder-enterprise"
     },
     {
@@ -5828,8 +5580,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:22:26.313497",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:58:48.052363",
       "source": "nowcoder-enterprise"
     },
     {
@@ -5859,8 +5611,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:22:26.329624",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:58:48.076903",
       "source": "nowcoder-enterprise"
     },
     {
@@ -5890,8 +5642,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:22:26.346167",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:58:48.098681",
       "source": "nowcoder-enterprise"
     },
     {
@@ -5921,8 +5673,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:22:38.217687",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:59:00.397143",
       "source": "nowcoder-enterprise"
     },
     {
@@ -5952,8 +5704,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:22:38.254489",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:59:00.448547",
       "source": "nowcoder-enterprise"
     },
     {
@@ -5983,8 +5735,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:22:38.272215",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:59:00.471576",
       "source": "nowcoder-enterprise"
     },
     {
@@ -6014,8 +5766,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:22:38.291408",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:59:00.495784",
       "source": "nowcoder-enterprise"
     },
     {
@@ -6045,8 +5797,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:22:38.321360",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:59:00.537439",
       "source": "nowcoder-enterprise"
     },
     {
@@ -6076,8 +5828,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:22:38.337744",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:59:00.562216",
       "source": "nowcoder-enterprise"
     },
     {
@@ -6107,8 +5859,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:22:38.413354",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:59:00.682002",
       "source": "nowcoder-enterprise"
     },
     {
@@ -6138,8 +5890,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:22:38.438327",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:59:00.705136",
       "source": "nowcoder-enterprise"
     },
     {
@@ -6169,8 +5921,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:22:38.459525",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:59:00.735009",
       "source": "nowcoder-enterprise"
     },
     {
@@ -6200,8 +5952,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:22:50.458337",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:59:12.827711",
       "source": "nowcoder-enterprise"
     },
     {
@@ -6231,8 +5983,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:22:50.474874",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:59:12.851185",
       "source": "nowcoder-enterprise"
     },
     {
@@ -6262,8 +6014,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:22:50.491093",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:59:12.875515",
       "source": "nowcoder-enterprise"
     },
     {
@@ -6293,8 +6045,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:22:50.509462",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:59:12.898467",
       "source": "nowcoder-enterprise"
     },
     {
@@ -6324,8 +6076,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:22:50.539170",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:59:12.937682",
       "source": "nowcoder-enterprise"
     },
     {
@@ -6355,8 +6107,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:22:50.556678",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:59:12.964739",
       "source": "nowcoder-enterprise"
     },
     {
@@ -6386,8 +6138,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:22:50.622885",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:59:13.051025",
       "source": "nowcoder-enterprise"
     },
     {
@@ -6417,8 +6169,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:22:50.639489",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:59:13.075986",
       "source": "nowcoder-enterprise"
     },
     {
@@ -6448,8 +6200,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:22:50.656145",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:59:13.098410",
       "source": "nowcoder-enterprise"
     },
     {
@@ -6479,8 +6231,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:23:02.774213",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:59:25.366641",
       "source": "nowcoder-enterprise"
     },
     {
@@ -6510,8 +6262,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:23:02.791151",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:59:25.388857",
       "source": "nowcoder-enterprise"
     },
     {
@@ -6541,8 +6293,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:23:02.812927",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:59:25.416527",
       "source": "nowcoder-enterprise"
     },
     {
@@ -6572,8 +6324,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:23:02.834415",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:59:25.438917",
       "source": "nowcoder-enterprise"
     },
     {
@@ -6603,8 +6355,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:23:02.868172",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:59:25.480462",
       "source": "nowcoder-enterprise"
     },
     {
@@ -6634,8 +6386,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:23:02.885452",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:59:25.501984",
       "source": "nowcoder-enterprise"
     },
     {
@@ -6665,8 +6417,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:23:02.951832",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:59:25.590123",
       "source": "nowcoder-enterprise"
     },
     {
@@ -6696,8 +6448,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:23:02.969232",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:59:25.614914",
       "source": "nowcoder-enterprise"
     },
     {
@@ -6727,8 +6479,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:23:02.985300",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:59:25.637041",
       "source": "nowcoder-enterprise"
     },
     {
@@ -6758,8 +6510,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:23:14.893834",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:59:37.765561",
       "source": "nowcoder-enterprise"
     },
     {
@@ -6789,8 +6541,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:23:14.910520",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:59:37.787031",
       "source": "nowcoder-enterprise"
     },
     {
@@ -6820,8 +6572,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:23:14.927869",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:59:37.810573",
       "source": "nowcoder-enterprise"
     },
     {
@@ -6851,8 +6603,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:23:14.943865",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:59:37.832919",
       "source": "nowcoder-enterprise"
     },
     {
@@ -6882,8 +6634,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:23:14.973458",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:59:37.872978",
       "source": "nowcoder-enterprise"
     },
     {
@@ -6913,8 +6665,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:23:14.990436",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:59:37.897194",
       "source": "nowcoder-enterprise"
     },
     {
@@ -6944,8 +6696,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:23:15.055089",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:59:37.983284",
       "source": "nowcoder-enterprise"
     },
     {
@@ -6975,8 +6727,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:23:15.072667",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:59:38.006025",
       "source": "nowcoder-enterprise"
     },
     {
@@ -7006,8 +6758,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:23:15.089620",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:59:38.030557",
       "source": "nowcoder-enterprise"
     },
     {
@@ -7037,8 +6789,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:23:26.918299",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:59:50.035457",
       "source": "nowcoder-enterprise"
     },
     {
@@ -7068,8 +6820,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:23:26.934467",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:59:50.060502",
       "source": "nowcoder-enterprise"
     },
     {
@@ -7099,8 +6851,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:23:26.950925",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:59:50.083362",
       "source": "nowcoder-enterprise"
     },
     {
@@ -7130,8 +6882,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:23:26.968351",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:59:50.110480",
       "source": "nowcoder-enterprise"
     },
     {
@@ -7161,8 +6913,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:23:26.998240",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:59:50.149367",
       "source": "nowcoder-enterprise"
     },
     {
@@ -7192,8 +6944,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:23:27.014910",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:59:50.171586",
       "source": "nowcoder-enterprise"
     },
     {
@@ -7223,8 +6975,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:23:27.077179",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:59:50.260576",
       "source": "nowcoder-enterprise"
     },
     {
@@ -7254,8 +7006,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:23:27.093762",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:59:50.282910",
       "source": "nowcoder-enterprise"
     },
     {
@@ -7285,8 +7037,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:23:27.110004",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T18:59:50.305124",
       "source": "nowcoder-enterprise"
     },
     {
@@ -7316,8 +7068,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:23:41.385771",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:00:02.719195",
       "source": "nowcoder-enterprise"
     },
     {
@@ -7347,8 +7099,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:23:41.402799",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:00:02.744484",
       "source": "nowcoder-enterprise"
     },
     {
@@ -7378,8 +7130,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:23:41.421052",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:00:02.769282",
       "source": "nowcoder-enterprise"
     },
     {
@@ -7409,8 +7161,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:23:41.438755",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:00:02.792996",
       "source": "nowcoder-enterprise"
     },
     {
@@ -7440,8 +7192,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:23:41.466951",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:00:02.832353",
       "source": "nowcoder-enterprise"
     },
     {
@@ -7471,8 +7223,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:23:41.482859",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:00:02.854508",
       "source": "nowcoder-enterprise"
     },
     {
@@ -7502,8 +7254,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:23:41.547102",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:00:02.938474",
       "source": "nowcoder-enterprise"
     },
     {
@@ -7533,8 +7285,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:23:41.563205",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:00:02.962646",
       "source": "nowcoder-enterprise"
     },
     {
@@ -7564,8 +7316,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:23:41.578684",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:00:02.984700",
       "source": "nowcoder-enterprise"
     },
     {
@@ -7595,8 +7347,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:23:53.502109",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:00:14.972148",
       "source": "nowcoder-enterprise"
     },
     {
@@ -7626,8 +7378,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:23:53.518284",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:00:15.000577",
       "source": "nowcoder-enterprise"
     },
     {
@@ -7657,8 +7409,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:23:53.535108",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:00:15.025824",
       "source": "nowcoder-enterprise"
     },
     {
@@ -7688,8 +7440,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:23:53.551704",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:00:15.051471",
       "source": "nowcoder-enterprise"
     },
     {
@@ -7719,8 +7471,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:23:53.606251",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:00:15.135097",
       "source": "nowcoder-enterprise"
     },
     {
@@ -7750,8 +7502,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:23:53.623802",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:00:15.163484",
       "source": "nowcoder-enterprise"
     },
     {
@@ -7781,8 +7533,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:23:53.692196",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:00:15.276837",
       "source": "nowcoder-enterprise"
     },
     {
@@ -7812,8 +7564,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:23:53.709835",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:00:15.303676",
       "source": "nowcoder-enterprise"
     },
     {
@@ -7843,8 +7595,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:23:53.727070",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:00:15.332166",
       "source": "nowcoder-enterprise"
     },
     {
@@ -7874,8 +7626,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:24:05.904258",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:00:27.303571",
       "source": "nowcoder-enterprise"
     },
     {
@@ -7905,8 +7657,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:24:05.920699",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:00:27.327646",
       "source": "nowcoder-enterprise"
     },
     {
@@ -7936,8 +7688,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:24:05.937528",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:00:27.348949",
       "source": "nowcoder-enterprise"
     },
     {
@@ -7967,8 +7719,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:24:05.954303",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:00:27.370542",
       "source": "nowcoder-enterprise"
     },
     {
@@ -7998,8 +7750,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:24:05.983399",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:00:27.411050",
       "source": "nowcoder-enterprise"
     },
     {
@@ -8029,8 +7781,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:24:05.999265",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:00:27.432439",
       "source": "nowcoder-enterprise"
     },
     {
@@ -8060,8 +7812,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:24:06.062685",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:00:27.530558",
       "source": "nowcoder-enterprise"
     },
     {
@@ -8091,8 +7843,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:24:06.079266",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:00:27.551837",
       "source": "nowcoder-enterprise"
     },
     {
@@ -8122,8 +7874,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:24:06.095681",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:00:27.574443",
       "source": "nowcoder-enterprise"
     },
     {
@@ -8153,8 +7905,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:24:18.065638",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:00:39.457202",
       "source": "nowcoder-enterprise"
     },
     {
@@ -8184,8 +7936,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:24:18.086975",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:00:39.479668",
       "source": "nowcoder-enterprise"
     },
     {
@@ -8215,8 +7967,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:24:18.104178",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:00:39.501165",
       "source": "nowcoder-enterprise"
     },
     {
@@ -8246,8 +7998,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:24:18.120625",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:00:39.524699",
       "source": "nowcoder-enterprise"
     },
     {
@@ -8277,8 +8029,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:24:18.150799",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:00:39.563162",
       "source": "nowcoder-enterprise"
     },
     {
@@ -8308,8 +8060,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:24:18.167743",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:00:39.584793",
       "source": "nowcoder-enterprise"
     },
     {
@@ -8339,8 +8091,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:24:18.230221",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:00:39.669049",
       "source": "nowcoder-enterprise"
     },
     {
@@ -8370,8 +8122,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:24:18.247641",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:00:39.693585",
       "source": "nowcoder-enterprise"
     },
     {
@@ -8401,8 +8153,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:24:18.263733",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:00:39.716680",
       "source": "nowcoder-enterprise"
     },
     {
@@ -8432,8 +8184,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:24:30.440266",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:00:51.651587",
       "source": "nowcoder-enterprise"
     },
     {
@@ -8463,8 +8215,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:24:30.456980",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:00:51.673967",
       "source": "nowcoder-enterprise"
     },
     {
@@ -8494,8 +8246,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:24:30.473879",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:00:51.695525",
       "source": "nowcoder-enterprise"
     },
     {
@@ -8525,8 +8277,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:24:30.490901",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:00:51.717182",
       "source": "nowcoder-enterprise"
     },
     {
@@ -8556,8 +8308,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:24:30.520493",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:00:51.757943",
       "source": "nowcoder-enterprise"
     },
     {
@@ -8587,8 +8339,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:24:30.537195",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:00:51.781011",
       "source": "nowcoder-enterprise"
     },
     {
@@ -8618,8 +8370,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:24:30.600605",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:00:51.864064",
       "source": "nowcoder-enterprise"
     },
     {
@@ -8649,8 +8401,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:24:30.617342",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:00:51.886230",
       "source": "nowcoder-enterprise"
     },
     {
@@ -8680,8 +8432,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:24:30.633942",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:00:51.910662",
       "source": "nowcoder-enterprise"
     },
     {
@@ -8711,8 +8463,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:24:42.842632",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:01:03.806149",
       "source": "nowcoder-enterprise"
     },
     {
@@ -8742,8 +8494,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:24:42.859105",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:01:03.826971",
       "source": "nowcoder-enterprise"
     },
     {
@@ -8773,8 +8525,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:24:42.874846",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:01:03.848576",
       "source": "nowcoder-enterprise"
     },
     {
@@ -8804,8 +8556,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:24:42.891492",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:01:03.868845",
       "source": "nowcoder-enterprise"
     },
     {
@@ -8835,8 +8587,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:24:42.922326",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:01:03.909388",
       "source": "nowcoder-enterprise"
     },
     {
@@ -8866,8 +8618,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:24:42.939320",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:01:03.930680",
       "source": "nowcoder-enterprise"
     },
     {
@@ -8897,8 +8649,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:24:43.003631",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:01:04.013479",
       "source": "nowcoder-enterprise"
     },
     {
@@ -8928,8 +8680,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:24:43.020485",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:01:04.034802",
       "source": "nowcoder-enterprise"
     },
     {
@@ -8959,8 +8711,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:24:43.036707",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:01:04.057348",
       "source": "nowcoder-enterprise"
     },
     {
@@ -8990,8 +8742,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:24:55.373655",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:01:16.599065",
       "source": "nowcoder-enterprise"
     },
     {
@@ -9021,8 +8773,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:24:55.390138",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:01:16.623652",
       "source": "nowcoder-enterprise"
     },
     {
@@ -9052,8 +8804,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:24:55.406851",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:01:16.645538",
       "source": "nowcoder-enterprise"
     },
     {
@@ -9083,8 +8835,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:24:55.426984",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:01:16.666032",
       "source": "nowcoder-enterprise"
     },
     {
@@ -9114,8 +8866,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:24:55.457014",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:01:16.705971",
       "source": "nowcoder-enterprise"
     },
     {
@@ -9145,8 +8897,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:24:55.473293",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:01:16.728373",
       "source": "nowcoder-enterprise"
     },
     {
@@ -9176,8 +8928,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:24:55.539925",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:01:16.813176",
       "source": "nowcoder-enterprise"
     },
     {
@@ -9207,8 +8959,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:24:55.556657",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:01:16.835200",
       "source": "nowcoder-enterprise"
     },
     {
@@ -9238,8 +8990,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:24:55.573749",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:01:16.859494",
       "source": "nowcoder-enterprise"
     },
     {
@@ -9269,8 +9021,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:25:07.877558",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:01:28.878279",
       "source": "nowcoder-enterprise"
     },
     {
@@ -9300,8 +9052,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:25:07.893382",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:01:28.900883",
       "source": "nowcoder-enterprise"
     },
     {
@@ -9331,8 +9083,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:25:07.908496",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:01:28.925427",
       "source": "nowcoder-enterprise"
     },
     {
@@ -9362,8 +9114,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:25:07.928565",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:01:28.946304",
       "source": "nowcoder-enterprise"
     },
     {
@@ -9393,8 +9145,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:25:07.958530",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:01:28.984585",
       "source": "nowcoder-enterprise"
     },
     {
@@ -9424,8 +9176,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:25:07.974883",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:01:29.009017",
       "source": "nowcoder-enterprise"
     },
     {
@@ -9455,8 +9207,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:25:08.039099",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:01:29.094249",
       "source": "nowcoder-enterprise"
     },
     {
@@ -9486,8 +9238,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:25:08.055987",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:01:29.116440",
       "source": "nowcoder-enterprise"
     },
     {
@@ -9517,8 +9269,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-11-30",
-      "scraped_at": "2026-11-30T11:25:08.073301",
+      "postedDate": "2026-12-01",
+      "scraped_at": "2026-12-01T19:01:29.141589",
       "source": "nowcoder-enterprise"
     },
     {
