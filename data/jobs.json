@@ -1,445 +1,11 @@
 {
-  "lastUpdated": "2026-12-18",
+  "lastUpdated": "2026-12-19",
   "note": "✅ realData:true 为实时抓取；🔗 realData:false 为官网直达",
-  "scrapedCount": 302,
+  "scrapedCount": 288,
   "staticCount": 15,
   "jobs": [
     {
       "id": 2001,
-      "company": "字节跳动",
-      "logo": "🎵",
-      "tier": "S",
-      "companyType": "互联网大厂",
-      "position": "实习 | java（实习）",
-      "category": [
-        "综合岗位"
-      ],
-      "location": "全国",
-      "type": "校招",
-      "season": "2026秋招",
-      "deadline": "以官网为准",
-      "headcount": "若干",
-      "realData": true,
-      "description": "字节跳动2026校招岗位：实习 | java（实习）",
-      "requirements": [
-        "以官网岗位要求为准"
-      ],
-      "applyUrl": "https://www.nowcoder.com/enterprise/665",
-      "tags": [
-        "字节跳动",
-        "校招",
-        "牛客直招"
-      ],
-      "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:54:09.642942",
-      "source": "nowcoder-enterprise"
-    },
-    {
-      "id": 2002,
-      "company": "字节跳动",
-      "logo": "🎵",
-      "tier": "S",
-      "companyType": "互联网大厂",
-      "position": "实习 | Java（实习）",
-      "category": [
-        "综合岗位"
-      ],
-      "location": "全国",
-      "type": "校招",
-      "season": "2026秋招",
-      "deadline": "以官网为准",
-      "headcount": "若干",
-      "realData": true,
-      "description": "字节跳动2026校招岗位：实习 | Java（实习）",
-      "requirements": [
-        "以官网岗位要求为准"
-      ],
-      "applyUrl": "https://www.nowcoder.com/enterprise/665",
-      "tags": [
-        "字节跳动",
-        "校招",
-        "牛客直招"
-      ],
-      "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:54:09.662541",
-      "source": "nowcoder-enterprise"
-    },
-    {
-      "id": 2004,
-      "company": "字节跳动",
-      "logo": "🎵",
-      "tier": "S",
-      "companyType": "互联网大厂",
-      "position": "实习 | Java(校招岗位)（实习）",
-      "category": [
-        "综合岗位"
-      ],
-      "location": "全国",
-      "type": "校招",
-      "season": "2026秋招",
-      "deadline": "以官网为准",
-      "headcount": "若干",
-      "realData": true,
-      "description": "字节跳动2026校招岗位：实习 | Java(校招岗位)（实习）",
-      "requirements": [
-        "以官网岗位要求为准"
-      ],
-      "applyUrl": "https://www.nowcoder.com/enterprise/665",
-      "tags": [
-        "字节跳动",
-        "校招",
-        "牛客直招"
-      ],
-      "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:54:09.702918",
-      "source": "nowcoder-enterprise"
-    },
-    {
-      "id": 2012,
-      "company": "字节跳动",
-      "logo": "🎵",
-      "tier": "S",
-      "companyType": "互联网大厂",
-      "position": "实习 | java校招实习（实习）",
-      "category": [
-        "综合岗位"
-      ],
-      "location": "全国",
-      "type": "校招",
-      "season": "2026秋招",
-      "deadline": "以官网为准",
-      "headcount": "若干",
-      "realData": true,
-      "description": "字节跳动2026校招岗位：实习 | java校招实习（实习）",
-      "requirements": [
-        "以官网岗位要求为准"
-      ],
-      "applyUrl": "https://www.nowcoder.com/enterprise/665",
-      "tags": [
-        "字节跳动",
-        "校招",
-        "牛客直招"
-      ],
-      "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:54:09.871102",
-      "source": "nowcoder-enterprise"
-    },
-    {
-      "id": 2013,
-      "company": "字节跳动",
-      "logo": "🎵",
-      "tier": "S",
-      "companyType": "互联网大厂",
-      "position": "实习 | AI Agent开发实习生",
-      "category": [
-        "综合岗位"
-      ],
-      "location": "全国",
-      "type": "校招",
-      "season": "2026秋招",
-      "deadline": "以官网为准",
-      "headcount": "若干",
-      "realData": true,
-      "description": "字节跳动2026校招岗位：实习 | AI Agent开发实习生",
-      "requirements": [
-        "以官网岗位要求为准"
-      ],
-      "applyUrl": "https://www.nowcoder.com/enterprise/665",
-      "tags": [
-        "字节跳动",
-        "校招",
-        "牛客直招"
-      ],
-      "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:54:09.892029",
-      "source": "nowcoder-enterprise"
-    },
-    {
-      "id": 2016,
-      "company": "腾讯",
-      "logo": "🐧",
-      "tier": "S",
-      "companyType": "互联网大厂",
-      "position": "实习 | 产品经理",
-      "category": [
-        "产品经理"
-      ],
-      "location": "全国",
-      "type": "校招",
-      "season": "2026秋招",
-      "deadline": "以官网为准",
-      "headcount": "若干",
-      "realData": true,
-      "description": "腾讯2026校招岗位：实习 | 产品经理",
-      "requirements": [
-        "以官网岗位要求为准"
-      ],
-      "applyUrl": "https://www.nowcoder.com/enterprise/138",
-      "tags": [
-        "腾讯",
-        "校招",
-        "牛客直招"
-      ],
-      "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:54:23.177173",
-      "source": "nowcoder-enterprise"
-    },
-    {
-      "id": 2017,
-      "company": "腾讯",
-      "logo": "🐧",
-      "tier": "S",
-      "companyType": "互联网大厂",
-      "position": "社招 | 大模型存储研发工程师(北京/深圳/上海)",
-      "category": [
-        "综合岗位"
-      ],
-      "location": "全国",
-      "type": "校招",
-      "season": "2026秋招",
-      "deadline": "以官网为准",
-      "headcount": "若干",
-      "realData": true,
-      "description": "腾讯2026校招岗位：社招 | 大模型存储研发工程师(北京/深圳/上海)",
-      "requirements": [
-        "以官网岗位要求为准"
-      ],
-      "applyUrl": "https://www.nowcoder.com/enterprise/138",
-      "tags": [
-        "腾讯",
-        "校招",
-        "牛客直招"
-      ],
-      "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:54:23.194461",
-      "source": "nowcoder-enterprise"
-    },
-    {
-      "id": 2018,
-      "company": "腾讯",
-      "logo": "🐧",
-      "tier": "S",
-      "companyType": "互联网大厂",
-      "position": "实习 | 腾讯IEG世界模型项目管理",
-      "category": [
-        "综合岗位"
-      ],
-      "location": "全国",
-      "type": "校招",
-      "season": "2026秋招",
-      "deadline": "以官网为准",
-      "headcount": "若干",
-      "realData": true,
-      "description": "腾讯2026校招岗位：实习 | 腾讯IEG世界模型项目管理",
-      "requirements": [
-        "以官网岗位要求为准"
-      ],
-      "applyUrl": "https://www.nowcoder.com/enterprise/138",
-      "tags": [
-        "腾讯",
-        "校招",
-        "牛客直招"
-      ],
-      "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:54:23.212717",
-      "source": "nowcoder-enterprise"
-    },
-    {
-      "id": 2019,
-      "company": "腾讯",
-      "logo": "🐧",
-      "tier": "S",
-      "companyType": "互联网大厂",
-      "position": "实习 | 腾讯Ieg世界模型数据实习生（供应商方向）",
-      "category": [
-        "数据科学"
-      ],
-      "location": "全国",
-      "type": "校招",
-      "season": "2026秋招",
-      "deadline": "以官网为准",
-      "headcount": "若干",
-      "realData": true,
-      "description": "腾讯2026校招岗位：实习 | 腾讯Ieg世界模型数据实习生（供应商方向）",
-      "requirements": [
-        "以官网岗位要求为准"
-      ],
-      "applyUrl": "https://www.nowcoder.com/enterprise/138",
-      "tags": [
-        "腾讯",
-        "校招",
-        "牛客直招"
-      ],
-      "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:54:23.230502",
-      "source": "nowcoder-enterprise"
-    },
-    {
-      "id": 2021,
-      "company": "腾讯",
-      "logo": "🐧",
-      "tier": "S",
-      "companyType": "互联网大厂",
-      "position": "实习 | WorldModel 游戏AI综合项目管理",
-      "category": [
-        "综合岗位"
-      ],
-      "location": "全国",
-      "type": "校招",
-      "season": "2026秋招",
-      "deadline": "以官网为准",
-      "headcount": "若干",
-      "realData": true,
-      "description": "腾讯2026校招岗位：实习 | WorldModel 游戏AI综合项目管理",
-      "requirements": [
-        "以官网岗位要求为准"
-      ],
-      "applyUrl": "https://www.nowcoder.com/enterprise/138",
-      "tags": [
-        "腾讯",
-        "校招",
-        "牛客直招"
-      ],
-      "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:54:23.266251",
-      "source": "nowcoder-enterprise"
-    },
-    {
-      "id": 2022,
-      "company": "腾讯",
-      "logo": "🐧",
-      "tier": "S",
-      "companyType": "互联网大厂",
-      "position": "社招 | 图像识别",
-      "category": [
-        "综合岗位"
-      ],
-      "location": "全国",
-      "type": "校招",
-      "season": "2026秋招",
-      "deadline": "以官网为准",
-      "headcount": "若干",
-      "realData": true,
-      "description": "腾讯2026校招岗位：社招 | 图像识别",
-      "requirements": [
-        "以官网岗位要求为准"
-      ],
-      "applyUrl": "https://www.nowcoder.com/enterprise/138",
-      "tags": [
-        "腾讯",
-        "校招",
-        "牛客直招"
-      ],
-      "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:54:23.283236",
-      "source": "nowcoder-enterprise"
-    },
-    {
-      "id": 2023,
-      "company": "腾讯",
-      "logo": "🐧",
-      "tier": "S",
-      "companyType": "互联网大厂",
-      "position": "社招 | 多模态数据处理专项",
-      "category": [
-        "数据科学"
-      ],
-      "location": "全国",
-      "type": "校招",
-      "season": "2026秋招",
-      "deadline": "以官网为准",
-      "headcount": "若干",
-      "realData": true,
-      "description": "腾讯2026校招岗位：社招 | 多模态数据处理专项",
-      "requirements": [
-        "以官网岗位要求为准"
-      ],
-      "applyUrl": "https://www.nowcoder.com/enterprise/138",
-      "tags": [
-        "腾讯",
-        "校招",
-        "牛客直招"
-      ],
-      "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:54:23.300862",
-      "source": "nowcoder-enterprise"
-    },
-    {
-      "id": 2024,
-      "company": "腾讯",
-      "logo": "🐧",
-      "tier": "S",
-      "companyType": "互联网大厂",
-      "position": "社招 | 数据挖掘",
-      "category": [
-        "数据科学"
-      ],
-      "location": "全国",
-      "type": "校招",
-      "season": "2026秋招",
-      "deadline": "以官网为准",
-      "headcount": "若干",
-      "realData": true,
-      "description": "腾讯2026校招岗位：社招 | 数据挖掘",
-      "requirements": [
-        "以官网岗位要求为准"
-      ],
-      "applyUrl": "https://www.nowcoder.com/enterprise/138",
-      "tags": [
-        "腾讯",
-        "校招",
-        "牛客直招"
-      ],
-      "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:54:23.318650",
-      "source": "nowcoder-enterprise"
-    },
-    {
-      "id": 2025,
-      "company": "腾讯",
-      "logo": "🐧",
-      "tier": "S",
-      "companyType": "互联网大厂",
-      "position": "实习 | 算法工程师",
-      "category": [
-        "AI算法"
-      ],
-      "location": "全国",
-      "type": "校招",
-      "season": "2026秋招",
-      "deadline": "以官网为准",
-      "headcount": "若干",
-      "realData": true,
-      "description": "腾讯2026校招岗位：实习 | 算法工程师",
-      "requirements": [
-        "以官网岗位要求为准"
-      ],
-      "applyUrl": "https://www.nowcoder.com/enterprise/138",
-      "tags": [
-        "腾讯",
-        "校招",
-        "牛客直招"
-      ],
-      "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:54:23.340271",
-      "source": "nowcoder-enterprise"
-    },
-    {
-      "id": 2026,
       "company": "阿里巴巴",
       "logo": "🛒",
       "tier": "S",
@@ -465,12 +31,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:54:35.983167",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:38:47.462626",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2027,
+      "id": 2002,
       "company": "阿里巴巴",
       "logo": "🛒",
       "tier": "S",
@@ -496,12 +62,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:54:36.001998",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:38:47.477943",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2028,
+      "id": 2003,
       "company": "阿里巴巴",
       "logo": "🛒",
       "tier": "S",
@@ -527,12 +93,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:54:36.021399",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:38:47.493702",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2029,
+      "id": 2004,
       "company": "阿里巴巴",
       "logo": "🛒",
       "tier": "S",
@@ -558,12 +124,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:54:36.039720",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:38:47.510136",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2030,
+      "id": 2005,
       "company": "阿里巴巴",
       "logo": "🛒",
       "tier": "S",
@@ -589,12 +155,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:54:36.072999",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:38:47.538212",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2031,
+      "id": 2006,
       "company": "阿里巴巴",
       "logo": "🛒",
       "tier": "S",
@@ -620,12 +186,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:54:36.092136",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:38:47.553488",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2032,
+      "id": 2007,
       "company": "阿里巴巴",
       "logo": "🛒",
       "tier": "S",
@@ -651,12 +217,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:54:36.164133",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:38:47.613912",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2033,
+      "id": 2008,
       "company": "阿里巴巴",
       "logo": "🛒",
       "tier": "S",
@@ -682,12 +248,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:54:36.182123",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:38:47.629286",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2034,
+      "id": 2009,
       "company": "阿里巴巴",
       "logo": "🛒",
       "tier": "S",
@@ -713,12 +279,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:54:36.199838",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:38:47.644177",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2035,
+      "id": 2010,
       "company": "美团",
       "logo": "🛵",
       "tier": "S",
@@ -744,12 +310,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:54:49.855662",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:39:06.062091",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2036,
+      "id": 2012,
       "company": "美团",
       "logo": "🛵",
       "tier": "S",
@@ -775,43 +341,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:54:49.876630",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:39:06.090393",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2038,
-      "company": "美团",
-      "logo": "🛵",
-      "tier": "S",
-      "companyType": "互联网大厂",
-      "position": "社招 | ai产品经理",
-      "category": [
-        "产品经理"
-      ],
-      "location": "全国",
-      "type": "校招",
-      "season": "2026秋招",
-      "deadline": "以官网为准",
-      "headcount": "若干",
-      "realData": true,
-      "description": "美团2026校招岗位：社招 | ai产品经理",
-      "requirements": [
-        "以官网岗位要求为准"
-      ],
-      "applyUrl": "https://www.nowcoder.com/enterprise/179",
-      "tags": [
-        "美团",
-        "校招",
-        "牛客直招"
-      ],
-      "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:54:49.913076",
-      "source": "nowcoder-enterprise"
-    },
-    {
-      "id": 2039,
+      "id": 2013,
       "company": "美团",
       "logo": "🛵",
       "tier": "S",
@@ -837,17 +372,17 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:54:49.930538",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:39:06.104502",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2040,
+      "id": 2014,
       "company": "美团",
       "logo": "🛵",
       "tier": "S",
       "companyType": "互联网大厂",
-      "position": "实习 | 初级产品经理实习生（可转正）",
+      "position": "社招 | ai产品经理",
       "category": [
         "产品经理"
       ],
@@ -857,7 +392,7 @@
       "deadline": "以官网为准",
       "headcount": "若干",
       "realData": true,
-      "description": "美团2026校招岗位：实习 | 初级产品经理实习生（可转正）",
+      "description": "美团2026校招岗位：社招 | ai产品经理",
       "requirements": [
         "以官网岗位要求为准"
       ],
@@ -868,12 +403,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:54:49.948677",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:39:06.118690",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2041,
+      "id": 2015,
       "company": "美团",
       "logo": "🛵",
       "tier": "S",
@@ -899,12 +434,43 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:54:49.966986",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:39:06.132963",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2046,
+      "id": 2016,
+      "company": "美团",
+      "logo": "🛵",
+      "tier": "S",
+      "companyType": "互联网大厂",
+      "position": "实习 | 初级产品经理实习生（可转正）",
+      "category": [
+        "产品经理"
+      ],
+      "location": "全国",
+      "type": "校招",
+      "season": "2026秋招",
+      "deadline": "以官网为准",
+      "headcount": "若干",
+      "realData": true,
+      "description": "美团2026校招岗位：实习 | 初级产品经理实习生（可转正）",
+      "requirements": [
+        "以官网岗位要求为准"
+      ],
+      "applyUrl": "https://www.nowcoder.com/enterprise/179",
+      "tags": [
+        "美团",
+        "校招",
+        "牛客直招"
+      ],
+      "isNew": true,
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:39:06.147104",
+      "source": "nowcoder-enterprise"
+    },
+    {
+      "id": 2020,
       "company": "美团",
       "logo": "🛵",
       "tier": "S",
@@ -930,12 +496,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:54:50.056676",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:39:06.203793",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2047,
+      "id": 2022,
       "company": "美团",
       "logo": "🛵",
       "tier": "S",
@@ -961,12 +527,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:54:50.075401",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:39:06.230192",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2048,
+      "id": 2023,
       "company": "美团",
       "logo": "🛵",
       "tier": "S",
@@ -992,12 +558,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:54:50.092759",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:39:06.243421",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2050,
+      "id": 2025,
       "company": "快手",
       "logo": "▶️",
       "tier": "A",
@@ -1023,12 +589,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:55:02.721952",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:39:20.899637",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2051,
+      "id": 2026,
       "company": "快手",
       "logo": "▶️",
       "tier": "A",
@@ -1054,12 +620,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:55:02.740909",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:39:20.914586",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2052,
+      "id": 2027,
       "company": "快手",
       "logo": "▶️",
       "tier": "A",
@@ -1085,12 +651,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:55:02.758076",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:39:20.930189",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2053,
+      "id": 2028,
       "company": "快手",
       "logo": "▶️",
       "tier": "A",
@@ -1116,12 +682,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:55:02.775777",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:39:20.944853",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2054,
+      "id": 2029,
       "company": "快手",
       "logo": "▶️",
       "tier": "A",
@@ -1147,12 +713,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:55:02.806909",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:39:20.973367",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2055,
+      "id": 2030,
       "company": "快手",
       "logo": "▶️",
       "tier": "A",
@@ -1178,12 +744,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:55:02.824344",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:39:20.990030",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2056,
+      "id": 2031,
       "company": "快手",
       "logo": "▶️",
       "tier": "A",
@@ -1209,12 +775,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:55:02.891482",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:39:21.047984",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2057,
+      "id": 2032,
       "company": "快手",
       "logo": "▶️",
       "tier": "A",
@@ -1240,12 +806,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:55:02.910636",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:39:21.063387",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2058,
+      "id": 2033,
       "company": "快手",
       "logo": "▶️",
       "tier": "A",
@@ -1271,12 +837,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:55:02.927486",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:39:21.079649",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2059,
+      "id": 2034,
       "company": "百度",
       "logo": "🔍",
       "tier": "A",
@@ -1302,12 +868,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:55:15.193220",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:39:37.748484",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2060,
+      "id": 2035,
       "company": "百度",
       "logo": "🔍",
       "tier": "A",
@@ -1333,12 +899,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:55:15.210071",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:39:37.763546",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2061,
+      "id": 2036,
       "company": "百度",
       "logo": "🔍",
       "tier": "A",
@@ -1364,12 +930,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:55:15.226610",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:39:37.788416",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2062,
+      "id": 2037,
       "company": "百度",
       "logo": "🔍",
       "tier": "A",
@@ -1395,12 +961,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:55:15.243258",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:39:37.804368",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2063,
+      "id": 2038,
       "company": "百度",
       "logo": "🔍",
       "tier": "A",
@@ -1426,12 +992,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:55:15.274088",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:39:37.841343",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2064,
+      "id": 2039,
       "company": "百度",
       "logo": "🔍",
       "tier": "A",
@@ -1457,12 +1023,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:55:15.291649",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:39:37.855535",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2065,
+      "id": 2040,
       "company": "百度",
       "logo": "🔍",
       "tier": "A",
@@ -1488,12 +1054,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:55:15.356958",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:39:37.913126",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2066,
+      "id": 2041,
       "company": "百度",
       "logo": "🔍",
       "tier": "A",
@@ -1519,12 +1085,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:55:15.373568",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:39:37.929487",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2067,
+      "id": 2042,
       "company": "百度",
       "logo": "🔍",
       "tier": "A",
@@ -1550,12 +1116,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:55:15.389944",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:39:37.944470",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2068,
+      "id": 2043,
       "company": "小红书",
       "logo": "📕",
       "tier": "A",
@@ -1581,12 +1147,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:55:27.275299",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:39:52.946159",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2069,
+      "id": 2044,
       "company": "小红书",
       "logo": "📕",
       "tier": "A",
@@ -1612,12 +1178,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:55:27.292530",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:39:52.961949",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2070,
+      "id": 2045,
       "company": "小红书",
       "logo": "📕",
       "tier": "A",
@@ -1643,12 +1209,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:55:27.309427",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:39:52.976614",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2071,
+      "id": 2046,
       "company": "小红书",
       "logo": "📕",
       "tier": "A",
@@ -1674,12 +1240,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:55:27.326178",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:39:52.991395",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2072,
+      "id": 2047,
       "company": "小红书",
       "logo": "📕",
       "tier": "A",
@@ -1705,12 +1271,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:55:27.356555",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:39:53.020377",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2073,
+      "id": 2048,
       "company": "小红书",
       "logo": "📕",
       "tier": "A",
@@ -1736,12 +1302,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:55:27.372650",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:39:53.035161",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2074,
+      "id": 2049,
       "company": "小红书",
       "logo": "📕",
       "tier": "A",
@@ -1767,12 +1333,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:55:27.437342",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:39:53.090932",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2075,
+      "id": 2050,
       "company": "小红书",
       "logo": "📕",
       "tier": "A",
@@ -1798,12 +1364,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:55:27.454178",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:39:53.105058",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2076,
+      "id": 2051,
       "company": "小红书",
       "logo": "📕",
       "tier": "A",
@@ -1829,12 +1395,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:55:27.472348",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:39:53.119373",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2077,
+      "id": 2052,
       "company": "京东",
       "logo": "🛍️",
       "tier": "S",
@@ -1860,12 +1426,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:55:39.371804",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:40:08.745747",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2078,
+      "id": 2053,
       "company": "京东",
       "logo": "🛍️",
       "tier": "S",
@@ -1891,12 +1457,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:55:39.388905",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:40:08.761212",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2079,
+      "id": 2054,
       "company": "京东",
       "logo": "🛍️",
       "tier": "S",
@@ -1922,12 +1488,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:55:39.405898",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:40:08.776249",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2080,
+      "id": 2055,
       "company": "京东",
       "logo": "🛍️",
       "tier": "S",
@@ -1953,12 +1519,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:55:39.423068",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:40:08.790448",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2081,
+      "id": 2056,
       "company": "京东",
       "logo": "🛍️",
       "tier": "S",
@@ -1984,12 +1550,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:55:39.453197",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:40:08.816661",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2082,
+      "id": 2057,
       "company": "京东",
       "logo": "🛍️",
       "tier": "S",
@@ -2015,12 +1581,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:55:39.470318",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:40:08.833093",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2083,
+      "id": 2058,
       "company": "京东",
       "logo": "🛍️",
       "tier": "S",
@@ -2046,12 +1612,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:55:39.536253",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:40:08.890333",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2084,
+      "id": 2059,
       "company": "京东",
       "logo": "🛍️",
       "tier": "S",
@@ -2077,12 +1643,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:55:39.553702",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:40:08.904571",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2085,
+      "id": 2060,
       "company": "京东",
       "logo": "🛍️",
       "tier": "S",
@@ -2108,12 +1674,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:55:39.570498",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:40:08.919712",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2086,
+      "id": 2061,
       "company": "网易",
       "logo": "🎮",
       "tier": "A",
@@ -2139,12 +1705,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:55:51.895819",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:40:21.956785",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2087,
+      "id": 2062,
       "company": "网易",
       "logo": "🎮",
       "tier": "A",
@@ -2170,12 +1736,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:55:51.913105",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:40:21.970448",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2088,
+      "id": 2063,
       "company": "网易",
       "logo": "🎮",
       "tier": "A",
@@ -2201,12 +1767,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:55:51.929217",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:40:21.985798",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2089,
+      "id": 2064,
       "company": "网易",
       "logo": "🎮",
       "tier": "A",
@@ -2232,12 +1798,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:55:51.945738",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:40:22.001112",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2090,
+      "id": 2065,
       "company": "网易",
       "logo": "🎮",
       "tier": "A",
@@ -2263,12 +1829,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:55:51.975567",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:40:22.029051",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2091,
+      "id": 2066,
       "company": "网易",
       "logo": "🎮",
       "tier": "A",
@@ -2294,12 +1860,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:55:51.991758",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:40:22.044746",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2092,
+      "id": 2067,
       "company": "网易",
       "logo": "🎮",
       "tier": "A",
@@ -2325,12 +1891,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:55:52.056500",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:40:22.100746",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2093,
+      "id": 2068,
       "company": "网易",
       "logo": "🎮",
       "tier": "A",
@@ -2356,12 +1922,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:55:52.073926",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:40:22.115875",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2094,
+      "id": 2069,
       "company": "网易",
       "logo": "🎮",
       "tier": "A",
@@ -2387,12 +1953,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:55:52.090992",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:40:22.130509",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2095,
+      "id": 2070,
       "company": "滴滴",
       "logo": "🚖",
       "tier": "A",
@@ -2418,12 +1984,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:56:04.110685",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:40:34.606755",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2096,
+      "id": 2071,
       "company": "滴滴",
       "logo": "🚖",
       "tier": "A",
@@ -2449,12 +2015,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:56:04.126349",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:40:34.620913",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2097,
+      "id": 2072,
       "company": "滴滴",
       "logo": "🚖",
       "tier": "A",
@@ -2480,12 +2046,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:56:04.142258",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:40:34.635223",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2098,
+      "id": 2073,
       "company": "滴滴",
       "logo": "🚖",
       "tier": "A",
@@ -2511,12 +2077,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:56:04.158584",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:40:34.650009",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2099,
+      "id": 2074,
       "company": "滴滴",
       "logo": "🚖",
       "tier": "A",
@@ -2542,12 +2108,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:56:04.190582",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:40:34.675627",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2100,
+      "id": 2075,
       "company": "滴滴",
       "logo": "🚖",
       "tier": "A",
@@ -2573,12 +2139,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:56:04.206774",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:40:34.690113",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2101,
+      "id": 2076,
       "company": "滴滴",
       "logo": "🚖",
       "tier": "A",
@@ -2604,12 +2170,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:56:04.273913",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:40:34.746264",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2102,
+      "id": 2077,
       "company": "滴滴",
       "logo": "🚖",
       "tier": "A",
@@ -2635,12 +2201,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:56:04.290469",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:40:34.761506",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2103,
+      "id": 2078,
       "company": "滴滴",
       "logo": "🚖",
       "tier": "A",
@@ -2666,12 +2232,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:56:04.307635",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:40:34.777709",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2104,
+      "id": 2079,
       "company": "谷歌",
       "logo": "🔎",
       "tier": "S",
@@ -2697,12 +2263,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:56:16.397881",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:40:47.761864",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2105,
+      "id": 2080,
       "company": "谷歌",
       "logo": "🔎",
       "tier": "S",
@@ -2728,12 +2294,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:56:16.417501",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:40:47.776746",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2106,
+      "id": 2081,
       "company": "谷歌",
       "logo": "🔎",
       "tier": "S",
@@ -2759,12 +2325,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:56:16.435822",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:40:47.791845",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2107,
+      "id": 2082,
       "company": "谷歌",
       "logo": "🔎",
       "tier": "S",
@@ -2790,12 +2356,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:56:16.454066",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:40:47.805936",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2108,
+      "id": 2083,
       "company": "谷歌",
       "logo": "🔎",
       "tier": "S",
@@ -2821,12 +2387,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:56:16.485346",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:40:47.833813",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2109,
+      "id": 2084,
       "company": "谷歌",
       "logo": "🔎",
       "tier": "S",
@@ -2852,12 +2418,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:56:16.502437",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:40:47.849168",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2110,
+      "id": 2085,
       "company": "谷歌",
       "logo": "🔎",
       "tier": "S",
@@ -2883,12 +2449,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:56:16.570960",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:40:47.906400",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2111,
+      "id": 2086,
       "company": "谷歌",
       "logo": "🔎",
       "tier": "S",
@@ -2914,12 +2480,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:56:16.590870",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:40:47.922300",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2112,
+      "id": 2087,
       "company": "谷歌",
       "logo": "🔎",
       "tier": "S",
@@ -2945,12 +2511,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:56:16.608310",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:40:47.936824",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2113,
+      "id": 2088,
       "company": "微软",
       "logo": "🪟",
       "tier": "S",
@@ -2976,12 +2542,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:56:29.080120",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:41:04.617766",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2114,
+      "id": 2089,
       "company": "微软",
       "logo": "🪟",
       "tier": "S",
@@ -3007,12 +2573,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:56:29.096929",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:41:04.631990",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2115,
+      "id": 2090,
       "company": "微软",
       "logo": "🪟",
       "tier": "S",
@@ -3038,12 +2604,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:56:29.114101",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:41:04.647150",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2116,
+      "id": 2091,
       "company": "微软",
       "logo": "🪟",
       "tier": "S",
@@ -3069,12 +2635,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:56:29.133577",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:41:04.661838",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2117,
+      "id": 2092,
       "company": "微软",
       "logo": "🪟",
       "tier": "S",
@@ -3100,12 +2666,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:56:29.163922",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:41:04.689537",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2118,
+      "id": 2093,
       "company": "微软",
       "logo": "🪟",
       "tier": "S",
@@ -3131,12 +2697,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:56:29.181549",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:41:04.704915",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2119,
+      "id": 2094,
       "company": "微软",
       "logo": "🪟",
       "tier": "S",
@@ -3162,12 +2728,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:56:29.250146",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:41:04.759712",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2120,
+      "id": 2095,
       "company": "微软",
       "logo": "🪟",
       "tier": "S",
@@ -3193,12 +2759,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:56:29.268679",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:41:04.774307",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2121,
+      "id": 2096,
       "company": "微软",
       "logo": "🪟",
       "tier": "S",
@@ -3224,12 +2790,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:56:29.285202",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:41:04.788628",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2122,
+      "id": 2097,
       "company": "高盛",
       "logo": "🏛️",
       "tier": "S",
@@ -3255,12 +2821,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:56:41.305462",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:41:19.423583",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2123,
+      "id": 2098,
       "company": "高盛",
       "logo": "🏛️",
       "tier": "S",
@@ -3286,12 +2852,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:56:41.323307",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:41:19.438174",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2124,
+      "id": 2099,
       "company": "高盛",
       "logo": "🏛️",
       "tier": "S",
@@ -3317,12 +2883,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:56:41.341773",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:41:19.453355",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2125,
+      "id": 2100,
       "company": "高盛",
       "logo": "🏛️",
       "tier": "S",
@@ -3348,12 +2914,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:56:41.360913",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:41:19.467197",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2126,
+      "id": 2101,
       "company": "高盛",
       "logo": "🏛️",
       "tier": "S",
@@ -3379,12 +2945,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:56:41.392128",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:41:19.493038",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2127,
+      "id": 2102,
       "company": "高盛",
       "logo": "🏛️",
       "tier": "S",
@@ -3410,12 +2976,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:56:41.411820",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:41:19.507882",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2128,
+      "id": 2103,
       "company": "高盛",
       "logo": "🏛️",
       "tier": "S",
@@ -3441,12 +3007,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:56:41.478098",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:41:19.563144",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2129,
+      "id": 2104,
       "company": "高盛",
       "logo": "🏛️",
       "tier": "S",
@@ -3472,12 +3038,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:56:41.496160",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:41:19.578526",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2130,
+      "id": 2105,
       "company": "高盛",
       "logo": "🏛️",
       "tier": "S",
@@ -3503,12 +3069,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:56:41.514143",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:41:19.592760",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2131,
+      "id": 2106,
       "company": "摩根大通",
       "logo": "🏦",
       "tier": "S",
@@ -3534,12 +3100,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:56:53.434171",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:41:35.375477",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2132,
+      "id": 2107,
       "company": "摩根大通",
       "logo": "🏦",
       "tier": "S",
@@ -3565,12 +3131,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:56:53.452575",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:41:35.389781",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2133,
+      "id": 2108,
       "company": "摩根大通",
       "logo": "🏦",
       "tier": "S",
@@ -3596,12 +3162,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:56:53.469712",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:41:35.406022",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2134,
+      "id": 2109,
       "company": "摩根大通",
       "logo": "🏦",
       "tier": "S",
@@ -3627,12 +3193,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:56:53.486499",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:41:35.420656",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2135,
+      "id": 2110,
       "company": "摩根大通",
       "logo": "🏦",
       "tier": "S",
@@ -3658,12 +3224,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:56:53.517724",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:41:35.445532",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2136,
+      "id": 2111,
       "company": "摩根大通",
       "logo": "🏦",
       "tier": "S",
@@ -3689,12 +3255,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:56:53.534717",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:41:35.460725",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2137,
+      "id": 2112,
       "company": "摩根大通",
       "logo": "🏦",
       "tier": "S",
@@ -3720,12 +3286,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:56:53.600900",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:41:35.514434",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2138,
+      "id": 2113,
       "company": "摩根大通",
       "logo": "🏦",
       "tier": "S",
@@ -3751,12 +3317,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:56:53.617709",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:41:35.528938",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2139,
+      "id": 2114,
       "company": "摩根大通",
       "logo": "🏦",
       "tier": "S",
@@ -3782,12 +3348,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:56:53.634446",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:41:35.543534",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2140,
+      "id": 2115,
       "company": "麦肯锡",
       "logo": "🎯",
       "tier": "S",
@@ -3813,12 +3379,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:57:05.974336",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:41:50.686181",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2141,
+      "id": 2116,
       "company": "麦肯锡",
       "logo": "🎯",
       "tier": "S",
@@ -3844,12 +3410,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:57:05.991682",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:41:50.700475",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2142,
+      "id": 2117,
       "company": "麦肯锡",
       "logo": "🎯",
       "tier": "S",
@@ -3875,12 +3441,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:57:06.009189",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:41:50.714823",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2143,
+      "id": 2118,
       "company": "麦肯锡",
       "logo": "🎯",
       "tier": "S",
@@ -3906,12 +3472,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:57:06.026546",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:41:50.728992",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2144,
+      "id": 2119,
       "company": "麦肯锡",
       "logo": "🎯",
       "tier": "S",
@@ -3937,12 +3503,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:57:06.056786",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:41:50.756361",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2145,
+      "id": 2120,
       "company": "麦肯锡",
       "logo": "🎯",
       "tier": "S",
@@ -3968,12 +3534,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:57:06.075531",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:41:50.771614",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2146,
+      "id": 2121,
       "company": "麦肯锡",
       "logo": "🎯",
       "tier": "S",
@@ -3999,12 +3565,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:57:06.140849",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:41:50.826095",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2147,
+      "id": 2122,
       "company": "麦肯锡",
       "logo": "🎯",
       "tier": "S",
@@ -4030,12 +3596,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:57:06.158553",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:41:50.840864",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2148,
+      "id": 2123,
       "company": "麦肯锡",
       "logo": "🎯",
       "tier": "S",
@@ -4061,12 +3627,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:57:06.175577",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:41:50.854652",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2149,
+      "id": 2124,
       "company": "BCG",
       "logo": "📊",
       "tier": "S",
@@ -4092,12 +3658,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:57:18.632677",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:42:05.652164",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2150,
+      "id": 2125,
       "company": "BCG",
       "logo": "📊",
       "tier": "S",
@@ -4123,12 +3689,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:57:18.649908",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:42:05.666433",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2151,
+      "id": 2126,
       "company": "BCG",
       "logo": "📊",
       "tier": "S",
@@ -4154,12 +3720,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:57:18.668343",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:42:05.681517",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2152,
+      "id": 2127,
       "company": "BCG",
       "logo": "📊",
       "tier": "S",
@@ -4185,12 +3751,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:57:18.685711",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:42:05.696176",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2153,
+      "id": 2128,
       "company": "BCG",
       "logo": "📊",
       "tier": "S",
@@ -4216,12 +3782,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:57:18.716768",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:42:05.722823",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2154,
+      "id": 2129,
       "company": "BCG",
       "logo": "📊",
       "tier": "S",
@@ -4247,12 +3813,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:57:18.734326",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:42:05.738210",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2155,
+      "id": 2130,
       "company": "BCG",
       "logo": "📊",
       "tier": "S",
@@ -4278,12 +3844,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:57:18.820817",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:42:05.793956",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2156,
+      "id": 2131,
       "company": "BCG",
       "logo": "📊",
       "tier": "S",
@@ -4309,12 +3875,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:57:18.839345",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:42:05.809210",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2157,
+      "id": 2132,
       "company": "BCG",
       "logo": "📊",
       "tier": "S",
@@ -4340,12 +3906,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:57:18.858556",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:42:05.823760",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2158,
+      "id": 2133,
       "company": "西门子",
       "logo": "🏭",
       "tier": "A",
@@ -4371,12 +3937,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:57:30.818708",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:42:20.340846",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2159,
+      "id": 2134,
       "company": "西门子",
       "logo": "🏭",
       "tier": "A",
@@ -4402,12 +3968,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:57:30.836290",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:42:20.355286",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2160,
+      "id": 2135,
       "company": "西门子",
       "logo": "🏭",
       "tier": "A",
@@ -4433,12 +3999,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:57:30.853296",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:42:20.369228",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2161,
+      "id": 2136,
       "company": "西门子",
       "logo": "🏭",
       "tier": "A",
@@ -4464,12 +4030,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:57:30.870835",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:42:20.383217",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2162,
+      "id": 2137,
       "company": "西门子",
       "logo": "🏭",
       "tier": "A",
@@ -4495,12 +4061,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:57:30.901846",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:42:20.408836",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2163,
+      "id": 2138,
       "company": "西门子",
       "logo": "🏭",
       "tier": "A",
@@ -4526,12 +4092,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:57:30.918988",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:42:20.432527",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2164,
+      "id": 2139,
       "company": "西门子",
       "logo": "🏭",
       "tier": "A",
@@ -4557,12 +4123,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:57:30.986569",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:42:20.489412",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2165,
+      "id": 2140,
       "company": "西门子",
       "logo": "🏭",
       "tier": "A",
@@ -4588,12 +4154,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:57:31.004560",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:42:20.503911",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2166,
+      "id": 2141,
       "company": "西门子",
       "logo": "🏭",
       "tier": "A",
@@ -4619,12 +4185,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:57:31.021666",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:42:20.534719",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2167,
+      "id": 2142,
       "company": "博世",
       "logo": "🔧",
       "tier": "A",
@@ -4650,12 +4216,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:57:43.139528",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:42:34.268481",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2168,
+      "id": 2143,
       "company": "博世",
       "logo": "🔧",
       "tier": "A",
@@ -4681,12 +4247,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:57:43.157589",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:42:34.281971",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2169,
+      "id": 2144,
       "company": "博世",
       "logo": "🔧",
       "tier": "A",
@@ -4712,12 +4278,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:57:43.175929",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:42:34.297047",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2170,
+      "id": 2145,
       "company": "博世",
       "logo": "🔧",
       "tier": "A",
@@ -4743,12 +4309,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:57:43.195116",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:42:34.311937",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2171,
+      "id": 2146,
       "company": "博世",
       "logo": "🔧",
       "tier": "A",
@@ -4774,12 +4340,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:57:43.227901",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:42:34.337187",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2172,
+      "id": 2147,
       "company": "博世",
       "logo": "🔧",
       "tier": "A",
@@ -4805,12 +4371,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:57:43.248750",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:42:34.351729",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2173,
+      "id": 2148,
       "company": "博世",
       "logo": "🔧",
       "tier": "A",
@@ -4836,12 +4402,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:57:43.318146",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:42:34.406518",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2174,
+      "id": 2149,
       "company": "博世",
       "logo": "🔧",
       "tier": "A",
@@ -4867,12 +4433,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:57:43.335826",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:42:34.422204",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2175,
+      "id": 2150,
       "company": "博世",
       "logo": "🔧",
       "tier": "A",
@@ -4898,12 +4464,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:57:43.354313",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:42:34.437097",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2176,
+      "id": 2151,
       "company": "施耐德电气",
       "logo": "⚡",
       "tier": "A",
@@ -4929,12 +4495,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:57:55.690024",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:42:47.358345",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2177,
+      "id": 2152,
       "company": "施耐德电气",
       "logo": "⚡",
       "tier": "A",
@@ -4960,12 +4526,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:57:55.708944",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:42:47.372518",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2178,
+      "id": 2153,
       "company": "施耐德电气",
       "logo": "⚡",
       "tier": "A",
@@ -4991,12 +4557,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:57:55.726984",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:42:47.386762",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2179,
+      "id": 2154,
       "company": "施耐德电气",
       "logo": "⚡",
       "tier": "A",
@@ -5022,12 +4588,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:57:55.744479",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:42:47.402653",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2180,
+      "id": 2155,
       "company": "施耐德电气",
       "logo": "⚡",
       "tier": "A",
@@ -5053,12 +4619,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:57:55.776542",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:42:47.428440",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2181,
+      "id": 2156,
       "company": "施耐德电气",
       "logo": "⚡",
       "tier": "A",
@@ -5084,12 +4650,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:57:55.794562",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:42:47.442345",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2182,
+      "id": 2157,
       "company": "施耐德电气",
       "logo": "⚡",
       "tier": "A",
@@ -5115,12 +4681,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:57:55.861553",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:42:47.498014",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2183,
+      "id": 2158,
       "company": "施耐德电气",
       "logo": "⚡",
       "tier": "A",
@@ -5146,12 +4712,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:57:55.882197",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:42:47.513545",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2184,
+      "id": 2159,
       "company": "施耐德电气",
       "logo": "⚡",
       "tier": "A",
@@ -5177,12 +4743,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:57:55.900443",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:42:47.528146",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2185,
+      "id": 2160,
       "company": "ABB中国",
       "logo": "🏗️",
       "tier": "A",
@@ -5208,12 +4774,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:58:08.636327",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:43:02.369751",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2186,
+      "id": 2161,
       "company": "ABB中国",
       "logo": "🏗️",
       "tier": "A",
@@ -5239,12 +4805,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:58:08.653423",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:43:02.383393",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2187,
+      "id": 2162,
       "company": "ABB中国",
       "logo": "🏗️",
       "tier": "A",
@@ -5270,12 +4836,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:58:08.671295",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:43:02.396683",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2188,
+      "id": 2163,
       "company": "ABB中国",
       "logo": "🏗️",
       "tier": "A",
@@ -5301,12 +4867,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:58:08.688973",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:43:02.410687",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2189,
+      "id": 2164,
       "company": "ABB中国",
       "logo": "🏗️",
       "tier": "A",
@@ -5332,12 +4898,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:58:08.720694",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:43:02.435236",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2190,
+      "id": 2165,
       "company": "ABB中国",
       "logo": "🏗️",
       "tier": "A",
@@ -5363,12 +4929,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:58:08.738511",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:43:02.449008",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2191,
+      "id": 2166,
       "company": "ABB中国",
       "logo": "🏗️",
       "tier": "A",
@@ -5394,12 +4960,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:58:08.804977",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:43:02.503807",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2192,
+      "id": 2167,
       "company": "ABB中国",
       "logo": "🏗️",
       "tier": "A",
@@ -5425,12 +4991,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:58:08.822707",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:43:02.518589",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2193,
+      "id": 2168,
       "company": "ABB中国",
       "logo": "🏗️",
       "tier": "A",
@@ -5456,12 +5022,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:58:08.840250",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:43:02.532891",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2194,
+      "id": 2169,
       "company": "比亚迪",
       "logo": "🚗",
       "tier": "S",
@@ -5487,12 +5053,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:58:21.307237",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:43:16.650522",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2195,
+      "id": 2170,
       "company": "比亚迪",
       "logo": "🚗",
       "tier": "S",
@@ -5518,12 +5084,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:58:21.324123",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:43:16.664270",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2196,
+      "id": 2171,
       "company": "比亚迪",
       "logo": "🚗",
       "tier": "S",
@@ -5549,12 +5115,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:58:21.341585",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:43:16.678476",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2197,
+      "id": 2172,
       "company": "比亚迪",
       "logo": "🚗",
       "tier": "S",
@@ -5580,12 +5146,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:58:21.359641",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:43:16.693731",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2198,
+      "id": 2173,
       "company": "比亚迪",
       "logo": "🚗",
       "tier": "S",
@@ -5611,12 +5177,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:58:21.392893",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:43:16.721049",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2199,
+      "id": 2174,
       "company": "比亚迪",
       "logo": "🚗",
       "tier": "S",
@@ -5642,12 +5208,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:58:21.414681",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:43:16.737192",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2200,
+      "id": 2175,
       "company": "比亚迪",
       "logo": "🚗",
       "tier": "S",
@@ -5673,12 +5239,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:58:21.481343",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:43:16.793232",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2201,
+      "id": 2176,
       "company": "比亚迪",
       "logo": "🚗",
       "tier": "S",
@@ -5704,12 +5270,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:58:21.499585",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:43:16.807624",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2202,
+      "id": 2177,
       "company": "比亚迪",
       "logo": "🚗",
       "tier": "S",
@@ -5735,12 +5301,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:58:21.517332",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:43:16.822502",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2203,
+      "id": 2178,
       "company": "特斯拉",
       "logo": "⚡",
       "tier": "S",
@@ -5766,12 +5332,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:58:34.257521",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:43:35.143596",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2204,
+      "id": 2179,
       "company": "特斯拉",
       "logo": "⚡",
       "tier": "S",
@@ -5797,12 +5363,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:58:34.275869",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:43:35.158731",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2205,
+      "id": 2180,
       "company": "特斯拉",
       "logo": "⚡",
       "tier": "S",
@@ -5828,12 +5394,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:58:34.295120",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:43:35.173465",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2206,
+      "id": 2181,
       "company": "特斯拉",
       "logo": "⚡",
       "tier": "S",
@@ -5859,12 +5425,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:58:34.313462",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:43:35.188316",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2207,
+      "id": 2182,
       "company": "特斯拉",
       "logo": "⚡",
       "tier": "S",
@@ -5890,12 +5456,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:58:34.346169",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:43:35.213526",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2208,
+      "id": 2183,
       "company": "特斯拉",
       "logo": "⚡",
       "tier": "S",
@@ -5921,12 +5487,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:58:34.364303",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:43:35.227725",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2209,
+      "id": 2184,
       "company": "特斯拉",
       "logo": "⚡",
       "tier": "S",
@@ -5952,12 +5518,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:58:34.434727",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:43:35.284573",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2210,
+      "id": 2185,
       "company": "特斯拉",
       "logo": "⚡",
       "tier": "S",
@@ -5983,12 +5549,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:58:34.452724",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:43:35.299357",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2211,
+      "id": 2186,
       "company": "特斯拉",
       "logo": "⚡",
       "tier": "S",
@@ -6014,12 +5580,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:58:34.470629",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:43:35.313575",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2212,
+      "id": 2187,
       "company": "华为",
       "logo": "📱",
       "tier": "S",
@@ -6045,12 +5611,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:58:46.590023",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:43:50.862565",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2213,
+      "id": 2188,
       "company": "华为",
       "logo": "📱",
       "tier": "S",
@@ -6076,12 +5642,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:58:46.608151",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:43:50.877510",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2214,
+      "id": 2189,
       "company": "华为",
       "logo": "📱",
       "tier": "S",
@@ -6107,12 +5673,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:58:46.625055",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:43:50.909770",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2215,
+      "id": 2190,
       "company": "华为",
       "logo": "📱",
       "tier": "S",
@@ -6138,12 +5704,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:58:46.642848",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:43:50.924252",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2216,
+      "id": 2191,
       "company": "华为",
       "logo": "📱",
       "tier": "S",
@@ -6169,12 +5735,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:58:46.676331",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:43:50.948739",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2217,
+      "id": 2192,
       "company": "华为",
       "logo": "📱",
       "tier": "S",
@@ -6200,12 +5766,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:58:46.695057",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:43:50.964354",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2218,
+      "id": 2193,
       "company": "华为",
       "logo": "📱",
       "tier": "S",
@@ -6231,12 +5797,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:58:46.765082",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:43:51.016579",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2219,
+      "id": 2194,
       "company": "华为",
       "logo": "📱",
       "tier": "S",
@@ -6262,12 +5828,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:58:46.782560",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:43:51.031047",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2220,
+      "id": 2195,
       "company": "华为",
       "logo": "📱",
       "tier": "S",
@@ -6293,12 +5859,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:58:46.800616",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:43:51.044936",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2221,
+      "id": 2196,
       "company": "中信证券",
       "logo": "📈",
       "tier": "S",
@@ -6324,12 +5890,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:58:59.337310",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:44:05.377938",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2222,
+      "id": 2197,
       "company": "中信证券",
       "logo": "📈",
       "tier": "S",
@@ -6355,12 +5921,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:58:59.356091",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:44:05.393499",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2223,
+      "id": 2198,
       "company": "中信证券",
       "logo": "📈",
       "tier": "S",
@@ -6386,12 +5952,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:58:59.373727",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:44:05.408422",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2224,
+      "id": 2199,
       "company": "中信证券",
       "logo": "📈",
       "tier": "S",
@@ -6417,12 +5983,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:58:59.391868",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:44:05.422711",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2225,
+      "id": 2200,
       "company": "中信证券",
       "logo": "📈",
       "tier": "S",
@@ -6448,12 +6014,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:58:59.425377",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:44:05.449554",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2226,
+      "id": 2201,
       "company": "中信证券",
       "logo": "📈",
       "tier": "S",
@@ -6479,12 +6045,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:58:59.444350",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:44:05.464368",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2227,
+      "id": 2202,
       "company": "中信证券",
       "logo": "📈",
       "tier": "S",
@@ -6510,12 +6076,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:58:59.511100",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:44:05.521454",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2228,
+      "id": 2203,
       "company": "中信证券",
       "logo": "📈",
       "tier": "S",
@@ -6541,12 +6107,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:58:59.529659",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:44:05.536075",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2229,
+      "id": 2204,
       "company": "中信证券",
       "logo": "📈",
       "tier": "S",
@@ -6572,12 +6138,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:58:59.550687",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:44:05.550485",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2230,
+      "id": 2205,
       "company": "招商证券",
       "logo": "💹",
       "tier": "S",
@@ -6603,12 +6169,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:59:11.947282",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:44:18.635666",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2231,
+      "id": 2206,
       "company": "招商证券",
       "logo": "💹",
       "tier": "S",
@@ -6634,12 +6200,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:59:11.964454",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:44:18.649866",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2232,
+      "id": 2207,
       "company": "招商证券",
       "logo": "💹",
       "tier": "S",
@@ -6665,12 +6231,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:59:11.981906",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:44:18.664399",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2233,
+      "id": 2208,
       "company": "招商证券",
       "logo": "💹",
       "tier": "S",
@@ -6696,12 +6262,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:59:11.999518",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:44:18.678096",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2234,
+      "id": 2209,
       "company": "招商证券",
       "logo": "💹",
       "tier": "S",
@@ -6727,12 +6293,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:59:12.032076",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:44:18.704338",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2235,
+      "id": 2210,
       "company": "招商证券",
       "logo": "💹",
       "tier": "S",
@@ -6758,12 +6324,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:59:12.050746",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:44:18.719778",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2236,
+      "id": 2211,
       "company": "招商证券",
       "logo": "💹",
       "tier": "S",
@@ -6789,12 +6355,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:59:12.118243",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:44:18.774290",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2237,
+      "id": 2212,
       "company": "招商证券",
       "logo": "💹",
       "tier": "S",
@@ -6820,12 +6386,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:59:12.137464",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:44:18.789466",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2238,
+      "id": 2213,
       "company": "招商证券",
       "logo": "💹",
       "tier": "S",
@@ -6851,12 +6417,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:59:12.155872",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:44:18.804119",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2239,
+      "id": 2214,
       "company": "华泰证券",
       "logo": "🏦",
       "tier": "A",
@@ -6882,12 +6448,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:59:24.230757",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:44:31.521758",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2240,
+      "id": 2215,
       "company": "华泰证券",
       "logo": "🏦",
       "tier": "A",
@@ -6913,12 +6479,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:59:24.249062",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:44:31.536852",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2241,
+      "id": 2216,
       "company": "华泰证券",
       "logo": "🏦",
       "tier": "A",
@@ -6944,12 +6510,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:59:24.267157",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:44:31.551559",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2242,
+      "id": 2217,
       "company": "华泰证券",
       "logo": "🏦",
       "tier": "A",
@@ -6975,12 +6541,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:59:24.285198",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:44:31.566654",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2243,
+      "id": 2218,
       "company": "华泰证券",
       "logo": "🏦",
       "tier": "A",
@@ -7006,12 +6572,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:59:24.320132",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:44:31.592732",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2244,
+      "id": 2219,
       "company": "华泰证券",
       "logo": "🏦",
       "tier": "A",
@@ -7037,12 +6603,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:59:24.338931",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:44:31.607246",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2245,
+      "id": 2220,
       "company": "华泰证券",
       "logo": "🏦",
       "tier": "A",
@@ -7068,12 +6634,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:59:24.411259",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:44:31.661142",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2246,
+      "id": 2221,
       "company": "华泰证券",
       "logo": "🏦",
       "tier": "A",
@@ -7099,12 +6665,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:59:24.428673",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:44:31.676039",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2247,
+      "id": 2222,
       "company": "华泰证券",
       "logo": "🏦",
       "tier": "A",
@@ -7130,12 +6696,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:59:24.447664",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:44:31.690738",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2248,
+      "id": 2223,
       "company": "国泰海通",
       "logo": "📊",
       "tier": "A",
@@ -7161,12 +6727,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:59:36.453831",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:44:46.606265",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2249,
+      "id": 2224,
       "company": "国泰海通",
       "logo": "📊",
       "tier": "A",
@@ -7192,12 +6758,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:59:36.471405",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:44:46.620981",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2250,
+      "id": 2225,
       "company": "国泰海通",
       "logo": "📊",
       "tier": "A",
@@ -7223,12 +6789,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:59:36.489803",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:44:46.635189",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2251,
+      "id": 2226,
       "company": "国泰海通",
       "logo": "📊",
       "tier": "A",
@@ -7254,12 +6820,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:59:36.509811",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:44:46.649895",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2252,
+      "id": 2227,
       "company": "国泰海通",
       "logo": "📊",
       "tier": "A",
@@ -7285,12 +6851,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:59:36.539565",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:44:46.674794",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2253,
+      "id": 2228,
       "company": "国泰海通",
       "logo": "📊",
       "tier": "A",
@@ -7316,12 +6882,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:59:36.557512",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:44:46.690364",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2254,
+      "id": 2229,
       "company": "国泰海通",
       "logo": "📊",
       "tier": "A",
@@ -7347,12 +6913,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:59:36.627552",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:44:46.742838",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2255,
+      "id": 2230,
       "company": "国泰海通",
       "logo": "📊",
       "tier": "A",
@@ -7378,12 +6944,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:59:36.644632",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:44:46.757454",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2256,
+      "id": 2231,
       "company": "国泰海通",
       "logo": "📊",
       "tier": "A",
@@ -7409,12 +6975,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:59:36.663627",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:44:46.771980",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2257,
+      "id": 2232,
       "company": "中金公司",
       "logo": "🌟",
       "tier": "S",
@@ -7440,12 +7006,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:59:48.716563",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:45:02.616893",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2258,
+      "id": 2233,
       "company": "中金公司",
       "logo": "🌟",
       "tier": "S",
@@ -7471,12 +7037,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:59:48.733839",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:45:02.643879",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2259,
+      "id": 2234,
       "company": "中金公司",
       "logo": "🌟",
       "tier": "S",
@@ -7502,12 +7068,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:59:48.777308",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:45:02.658196",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2260,
+      "id": 2235,
       "company": "中金公司",
       "logo": "🌟",
       "tier": "S",
@@ -7533,12 +7099,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:59:48.797949",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:45:02.672663",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2261,
+      "id": 2236,
       "company": "中金公司",
       "logo": "🌟",
       "tier": "S",
@@ -7564,12 +7130,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:59:48.832645",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:45:02.700194",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2262,
+      "id": 2237,
       "company": "中金公司",
       "logo": "🌟",
       "tier": "S",
@@ -7595,12 +7161,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:59:48.851481",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:45:02.714258",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2263,
+      "id": 2238,
       "company": "中金公司",
       "logo": "🌟",
       "tier": "S",
@@ -7626,12 +7192,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:59:48.920434",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:45:02.767257",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2264,
+      "id": 2239,
       "company": "中金公司",
       "logo": "🌟",
       "tier": "S",
@@ -7657,12 +7223,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:59:48.938728",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:45:02.782103",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2265,
+      "id": 2240,
       "company": "中金公司",
       "logo": "🌟",
       "tier": "S",
@@ -7688,12 +7254,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T07:59:48.956762",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:45:02.796747",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2266,
+      "id": 2241,
       "company": "雅诗兰黛",
       "logo": "💄",
       "tier": "S",
@@ -7719,12 +7285,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:00:01.138199",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:45:16.490892",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2267,
+      "id": 2242,
       "company": "雅诗兰黛",
       "logo": "💄",
       "tier": "S",
@@ -7750,12 +7316,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:00:01.155215",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:45:16.505521",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2268,
+      "id": 2243,
       "company": "雅诗兰黛",
       "logo": "💄",
       "tier": "S",
@@ -7781,12 +7347,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:00:01.172352",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:45:16.519775",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2269,
+      "id": 2244,
       "company": "雅诗兰黛",
       "logo": "💄",
       "tier": "S",
@@ -7812,12 +7378,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:00:01.189841",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:45:16.534423",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2270,
+      "id": 2245,
       "company": "雅诗兰黛",
       "logo": "💄",
       "tier": "S",
@@ -7843,12 +7409,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:00:01.221572",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:45:16.559538",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2271,
+      "id": 2246,
       "company": "雅诗兰黛",
       "logo": "💄",
       "tier": "S",
@@ -7874,12 +7440,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:00:01.239596",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:45:16.574043",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2272,
+      "id": 2247,
       "company": "雅诗兰黛",
       "logo": "💄",
       "tier": "S",
@@ -7905,12 +7471,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:00:01.308488",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:45:16.628034",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2273,
+      "id": 2248,
       "company": "雅诗兰黛",
       "logo": "💄",
       "tier": "S",
@@ -7936,12 +7502,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:00:01.326935",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:45:16.642561",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2274,
+      "id": 2249,
       "company": "雅诗兰黛",
       "logo": "💄",
       "tier": "S",
@@ -7967,12 +7533,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:00:01.343499",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:45:16.656892",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2275,
+      "id": 2250,
       "company": "欧莱雅",
       "logo": "🌸",
       "tier": "S",
@@ -7998,12 +7564,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:00:16.081351",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:45:31.624796",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2276,
+      "id": 2251,
       "company": "欧莱雅",
       "logo": "🌸",
       "tier": "S",
@@ -8029,12 +7595,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:00:16.098619",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:45:31.639590",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2277,
+      "id": 2252,
       "company": "欧莱雅",
       "logo": "🌸",
       "tier": "S",
@@ -8060,12 +7626,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:00:16.117119",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:45:31.654396",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2278,
+      "id": 2253,
       "company": "欧莱雅",
       "logo": "🌸",
       "tier": "S",
@@ -8091,12 +7657,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:00:16.133536",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:45:31.669463",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2279,
+      "id": 2254,
       "company": "欧莱雅",
       "logo": "🌸",
       "tier": "S",
@@ -8122,12 +7688,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:00:16.164447",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:45:31.693669",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2280,
+      "id": 2255,
       "company": "欧莱雅",
       "logo": "🌸",
       "tier": "S",
@@ -8153,12 +7719,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:00:16.181535",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:45:31.707464",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2281,
+      "id": 2256,
       "company": "欧莱雅",
       "logo": "🌸",
       "tier": "S",
@@ -8184,12 +7750,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:00:16.288176",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:45:31.761010",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2282,
+      "id": 2257,
       "company": "欧莱雅",
       "logo": "🌸",
       "tier": "S",
@@ -8215,12 +7781,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:00:16.305714",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:45:31.775123",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2283,
+      "id": 2258,
       "company": "欧莱雅",
       "logo": "🌸",
       "tier": "S",
@@ -8246,12 +7812,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:00:16.322261",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:45:31.790244",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2284,
+      "id": 2259,
       "company": "宝洁",
       "logo": "🧴",
       "tier": "S",
@@ -8277,12 +7843,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:00:28.813542",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:45:47.820959",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2285,
+      "id": 2260,
       "company": "宝洁",
       "logo": "🧴",
       "tier": "S",
@@ -8308,12 +7874,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:00:28.831040",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:45:47.835586",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2286,
+      "id": 2261,
       "company": "宝洁",
       "logo": "🧴",
       "tier": "S",
@@ -8339,12 +7905,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:00:28.847899",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:45:47.851728",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2287,
+      "id": 2262,
       "company": "宝洁",
       "logo": "🧴",
       "tier": "S",
@@ -8370,12 +7936,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:00:28.868125",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:45:47.867885",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2288,
+      "id": 2263,
       "company": "宝洁",
       "logo": "🧴",
       "tier": "S",
@@ -8401,12 +7967,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:00:28.899471",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:45:47.895099",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2289,
+      "id": 2264,
       "company": "宝洁",
       "logo": "🧴",
       "tier": "S",
@@ -8432,12 +7998,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:00:28.916361",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:45:47.910435",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2290,
+      "id": 2265,
       "company": "宝洁",
       "logo": "🧴",
       "tier": "S",
@@ -8463,12 +8029,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:00:28.985097",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:45:47.967259",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2291,
+      "id": 2266,
       "company": "宝洁",
       "logo": "🧴",
       "tier": "S",
@@ -8494,12 +8060,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:00:29.003456",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:45:47.981980",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2292,
+      "id": 2267,
       "company": "宝洁",
       "logo": "🧴",
       "tier": "S",
@@ -8525,12 +8091,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:00:29.020684",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:45:47.996242",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2293,
+      "id": 2268,
       "company": "联合利华",
       "logo": "🌿",
       "tier": "S",
@@ -8556,12 +8122,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:00:41.119163",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:46:01.908830",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2294,
+      "id": 2269,
       "company": "联合利华",
       "logo": "🌿",
       "tier": "S",
@@ -8587,12 +8153,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:00:41.137245",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:46:01.922815",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2295,
+      "id": 2270,
       "company": "联合利华",
       "logo": "🌿",
       "tier": "S",
@@ -8618,12 +8184,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:00:41.156762",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:46:01.937781",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2296,
+      "id": 2271,
       "company": "联合利华",
       "logo": "🌿",
       "tier": "S",
@@ -8649,12 +8215,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:00:41.175007",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:46:01.955302",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2297,
+      "id": 2272,
       "company": "联合利华",
       "logo": "🌿",
       "tier": "S",
@@ -8680,12 +8246,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:00:41.203022",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:46:01.981765",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2298,
+      "id": 2273,
       "company": "联合利华",
       "logo": "🌿",
       "tier": "S",
@@ -8711,12 +8277,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:00:41.220119",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:46:01.996585",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2299,
+      "id": 2274,
       "company": "联合利华",
       "logo": "🌿",
       "tier": "S",
@@ -8742,12 +8308,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:00:41.286162",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:46:02.053394",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2300,
+      "id": 2275,
       "company": "联合利华",
       "logo": "🌿",
       "tier": "S",
@@ -8773,12 +8339,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:00:41.305237",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:46:02.069097",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2301,
+      "id": 2276,
       "company": "联合利华",
       "logo": "🌿",
       "tier": "S",
@@ -8804,12 +8370,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:00:41.324586",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:46:02.085338",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2302,
+      "id": 2277,
       "company": "阿迪达斯",
       "logo": "⚽",
       "tier": "A",
@@ -8835,12 +8401,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:00:53.782101",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:46:15.570952",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2303,
+      "id": 2278,
       "company": "阿迪达斯",
       "logo": "⚽",
       "tier": "A",
@@ -8866,12 +8432,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:00:53.801195",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:46:15.586753",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2304,
+      "id": 2279,
       "company": "阿迪达斯",
       "logo": "⚽",
       "tier": "A",
@@ -8897,12 +8463,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:00:53.820654",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:46:15.602497",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2305,
+      "id": 2280,
       "company": "阿迪达斯",
       "logo": "⚽",
       "tier": "A",
@@ -8928,12 +8494,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:00:53.840011",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:46:15.617725",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2306,
+      "id": 2281,
       "company": "阿迪达斯",
       "logo": "⚽",
       "tier": "A",
@@ -8959,12 +8525,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:00:53.871255",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:46:15.643212",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2307,
+      "id": 2282,
       "company": "阿迪达斯",
       "logo": "⚽",
       "tier": "A",
@@ -8990,12 +8556,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:00:53.891259",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:46:15.658356",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2308,
+      "id": 2283,
       "company": "阿迪达斯",
       "logo": "⚽",
       "tier": "A",
@@ -9021,12 +8587,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:00:53.961133",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:46:15.713256",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2309,
+      "id": 2284,
       "company": "阿迪达斯",
       "logo": "⚽",
       "tier": "A",
@@ -9052,12 +8618,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:00:53.979808",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:46:15.727965",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2310,
+      "id": 2285,
       "company": "阿迪达斯",
       "logo": "⚽",
       "tier": "A",
@@ -9083,12 +8649,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:00:53.996903",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:46:15.742954",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2311,
+      "id": 2286,
       "company": "星巴克",
       "logo": "☕",
       "tier": "A",
@@ -9114,12 +8680,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:01:06.099646",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:46:31.551265",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2312,
+      "id": 2287,
       "company": "星巴克",
       "logo": "☕",
       "tier": "A",
@@ -9145,12 +8711,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:01:06.117844",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:46:31.566266",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2313,
+      "id": 2288,
       "company": "星巴克",
       "logo": "☕",
       "tier": "A",
@@ -9176,12 +8742,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:01:06.135504",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:46:31.580034",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2314,
+      "id": 2289,
       "company": "星巴克",
       "logo": "☕",
       "tier": "A",
@@ -9207,12 +8773,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:01:06.152843",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:46:31.593745",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2315,
+      "id": 2290,
       "company": "星巴克",
       "logo": "☕",
       "tier": "A",
@@ -9238,12 +8804,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:01:06.184598",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:46:31.618590",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2316,
+      "id": 2291,
       "company": "星巴克",
       "logo": "☕",
       "tier": "A",
@@ -9269,12 +8835,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:01:06.202871",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:46:31.633192",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2317,
+      "id": 2292,
       "company": "星巴克",
       "logo": "☕",
       "tier": "A",
@@ -9300,12 +8866,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:01:06.273764",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:46:31.688988",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2318,
+      "id": 2293,
       "company": "星巴克",
       "logo": "☕",
       "tier": "A",
@@ -9331,12 +8897,12 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:01:06.292519",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:46:31.703704",
       "source": "nowcoder-enterprise"
     },
     {
-      "id": 2319,
+      "id": 2294,
       "company": "星巴克",
       "logo": "☕",
       "tier": "A",
@@ -9362,8 +8928,8 @@
         "牛客直招"
       ],
       "isNew": true,
-      "postedDate": "2026-12-18",
-      "scraped_at": "2026-12-18T08:01:06.309263",
+      "postedDate": "2026-12-19",
+      "scraped_at": "2026-12-19T07:46:31.717672",
       "source": "nowcoder-enterprise"
     },
     {
